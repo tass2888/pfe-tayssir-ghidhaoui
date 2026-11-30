@@ -1,0 +1,21 @@
+Enrollment
+Assessed for eligibility (n=88)
+Excluded (n=0)
+Not meeting inclusion criteria (n=0 )
+Declined to participate (n=0 )
+Randomized (n=88)
+Allocation
+Allocated to experimental group(n=44)
+Allocated to control group (n=44)
+· Received allocated intervention (n=44 )
+· Received allocated intervention (n=44 )
+Follow-Up
+Lost to follow-up (give reasons) (n= 2)
+Lost to follow-up (give reasons) (n=3)
+Discontinued intervention due to uncertain
+Discontinued intervention due touncertain
+pandemic situation (n =2)
+pandemic situation (n =3)
+Analysis
+Analysed (n=44)
+Analysed (n= 44)

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مراجعة الإنجليزية - السنة الخامسة - الفصل الأول - تونس</title>
+<style>
+  @page { size: A4; margin: 11mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+    color: #1f2937;
+    direction: rtl;
+    background: #fffdf8;
+    font-size: 12.5px;
+    line-height: 1.7;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(circle at 10% 8%, rgba(14,124,134,.10) 0 70px, transparent 72px),
+      radial-gradient(circle at 90% 18%, rgba(245,158,11,.12) 0 60px, transparent 62px),
+      radial-gradient(circle at 50% 96%, rgba(124,58,237,.08) 0 90px, transparent 92px);
+  }
+  .hero {
+    background: linear-gradient(135deg, #0e7c86, #14b8a6 55%, #f59e0b);
+    color: #fff;
+    border-radius: 22px;
+    padding: 18px 22px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(14,124,134,.25);
+    margin-bottom: 14px;
+  }
+  .hero::after {
+    content: "★  ✦  ★  ✦  ★";
+    position: absolute;
+    left: -10px;
+    bottom: -6px;
+    font-size: 42px;
+    opacity: .14;
+    letter-spacing: 12px;
+  }
+  .hero h1 { margin: 0 0 4px; font-size: 25px; font-weight: 800; }
+  .hero p { margin: 0; font-size: 13px; opacity: .95; }
+  .flag { position: absolute; left: 20px; top: 14px; font-size: 30px; }
+  .chips { margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    background: rgba(255,255,255,.22);
+    border: 1px solid rgba(255,255,255,.45);
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 13px 15px;
+    margin: 0 0 12px;
+    box-shadow: 0 4px 12px rgba(15,23,42,.06);
+    break-inside: avoid;
+  }
+  .card h2 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    color: #0e7c86;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card h3 {
+    margin: 10px 0 5px;
+    font-size: 13.5px;
+    color: #7c3aed;
+  }
+  .intro { background: #fff8e7; border-color: #fcd34d; }
+  .tip { background: #ecfdf5; border-color: #6ee7b7; }
+  .warn { background: #fff1f2; border-color: #fda4af; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; }
+  .en {
+    direction: ltr;
+    unicode-bidi: isolate;
+    display: inline-block;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 700;
+    color: #0e7c86;
+    background: #f0fdfa;
+    padding: 1px 7px;
+    border-radius: 8px;
+    border: 1px solid #99f6e4;
+  }
+  .ar { color: #374151; }
+  .word {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 3px 8px;
+    margin: 2px;
+    font-size: 11.5px;
+  }
+  .word b { direction: ltr; unicode-bidi: isolate; color: #7c3aed; }
+  table { width: 100%; border-collapse: collapse; font-size: 11.5px; margin-top: 6px; }
+  th { background: #0e7c86; color: #fff; padding: 6px 8px; text-align: right; }
+  td { padding: 6px 8px; border-bottom: 1px solid #e5e7eb; }
+  tr:nth-child(even) td { background: #f8fafc; }
+  ol, ul { margin: 5px 0 5px 18px; padding: 0; }
+  li { margin: 3px 0; }
+  .badge {
+    display: inline-block;
+    background: linear-gradient(135deg,#f59e0b,#ef4444);
+    color: #fff;
+    border-radius: 999px;
+    padding: 3px 12px;
+    font-size: 11px;
+    font-weight: 800;
+  }
+  .qbox {
+    background: #f5f3ff;
+    border: 1px dashed #a78bfa;
+    border-radius: 12px;
+    padding: 8px 10px;
+    margin: 6px 0;
+  }
+  .answer {
+    background: #ecfdf5;
+    border-right: 5px solid #16a34a;
+    border-radius: 10px;
+    padding: 8px 10px;
+    font-size: 11.5px;
+  }
+  .footer {
+    text-align: center;
+    color: #6b7280;
+    font-size: 10.5px;
+    margin-top: 12px;
+    border-top: 1px dashed #d1d5db;
+    padding-top: 8px;
+  }
+  .page-break { break-before: page; }
+  .star { color: #f59e0b; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="flag">🇹🇳</div>
+  <h1>🌟 دليل مراجعة الإنجليزية</h1>
+  <p>السنة الخامسة ابتدائي • الفصل الأول • البرنامج التونسي</p>
+  <div class="chips">
+    <span class="chip">📘 الوحدة 1: Introducing Others</span>
+    <span class="chip">🏡 الوحدة 2: Describing People &amp; Places</span>
+    <span class="chip">🪁 الوحدة 3: In the Playground</span>
+  </div>
+</header>
+
+<section class="card intro">
+  <h2>📝 كيف تستخدم هذه الورقة؟</h2>
+  <p>الشرح والتعليمات <b>بالعربية</b>، والكلمات والجمل المطلوبة <b>بالإنجليزية</b> تطبيقٌ عملي. اقرأ، غلّط الكلمات، ثم حلّ التمارين في النهاية. ولا تنسَ مراجعة دفترك مع الأستاذة.</p>
+</section>
+
+<section class="card">
+  <h2>👨‍👩‍👧‍👦 الوحدة 1 — Introducing Others <span class="badge">أقدّم الآخرين</span></h2>
+  <div class="grid3">
+    <div>
+      <h3>أفراد العائلة</h3>
+      <span class="word"><b>mother</b> أم</span>
+      <span class="word"><b>father</b> أب</span>
+      <span class="word"><b>sister</b> أخت</span>
+      <span class="word"><b>brother</b> أخ</span>
+      <span class="word"><b>grandmother</b> جدة</span>
+      <span class="word"><b>grandfather</b> جد</span>
+      <span class="word"><b>uncle</b> عم/خال</span>
+      <span class="word"><b>aunt</b> عمة/خالة</span>
+      <span class="word"><b>cousin</b> ابن العم/الخالة</span>
+    </div>
+    <div>
+      <h3>جمل مهمة</h3>
+      <p><span class="en">This is my sister.</span><br><span class="ar">هذه أختي.</span></p>
+      <p><span class="en">He is my brother.</span><br><span class="ar">هو أخي.</span></p>
+      <p><span class="en">She is ten years old.</span><br><span class="ar">عمرها عشر سنوات.</span></p>
+      <p><span class="en">Nice to meet you!</span><br><span class="ar">سعدت بلقائك!</span></p>
+    </div>
+    <div>
+      <h3>انتبه! ⚠️</h3>
+      <ul>
+        <li><b>He</b> للذكر، <b>She</b> للأنثى.</li>
+        <li>نقول <span class="en">This is my mother</span> لا <span class="en">This is me mother</span>.</li>
+        <li>السؤال عن العمر: <span class="en">How old are you?</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>🏡 الوحدة 2 — Describing People &amp; Places <span class="badge">أصف الأشخاص والأماكن</span></h2>
+  <div class="grid2">
+    <div>
+      <h3>صفات الأشخاص</h3>
+      <span class="word"><b>tall</b> طويل</span>
+      <span class="word"><b>short</b> قصير</span>
+      <span class="word"><b>young</b> صغير السن</span>
+      <span class="word"><b>old</b> كبير السن</span>
+      <span class="word"><b>kind</b> لطيف</span>
+      <span class="word"><b>funny</b> مضحك</span>
+      <span class="word"><b>clever</b> ذكي</span>
+      <span class="word"><b>beautiful</b> جميل</span>
+      <h3>الأماكن</h3>
+      <span class="word"><b>house</b> بيت</span>
+      <span class="word"><b>school</b> مدرسة</span>
+      <span class="word"><b>garden</b> حديقة</span>
+      <span class="word"><b>kitchen</b> مطبخ</span>
+      <span class="word"><b>bedroom</b> غرفة نوم</span>
+      <span class="word"><b>park</b> منتزه</span>
+    </div>
+    <div>
+      <h3>تراكيب مهمة</h3>
+      <table>
+        <tr><th>الإنجليزية</th><th>العربية</th></tr>
+        <tr><td><span class="en">There is a garden.</span></td><td>توجد حديقة.</td></tr>
+        <tr><td><span class="en">There are two cats.</span></td><td>يوجد قطّان.</td></tr>
+        <tr><td><span class="en">It is big and clean.</span></td><td>إنه كبير ونظيف.</td></tr>
+        <tr><td><span class="en">Where is the ball?</span></td><td>أين الكرة؟</td></tr>
+        <tr><td><span class="en">It is under the table.</span></td><td>إنها تحت الطاولة.</td></tr>
+      </table>
+      <p class="tip" style="border:1px solid #6ee7b7;border-radius:10px;padding:6px 9px;margin-top:8px;">
+        💡 <b>in</b> (داخل) • <b>on</b> (فوق) • <b>under</b> (تحت) • <b>next to</b> (بجانب)
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>🪁 الوحدة 3 — In the Playground <span class="badge">في ملعب اللعب</span></h2>
+  <div class="grid2">
+    <div>
+      <h3>ألعاب ونشاطات</h3>
+      <span class="word"><b>ball</b> كرة</span>
+      <span class="word"><b>kite</b> طائرة ورقية</span>
+      <span class="word"><b>swing</b> أرجوحة</span>
+      <span class="word"><b>slide</b> زلّاجة</span>
+      <span class="word"><b>bike</b> درّاجة</span>
+      <span class="word"><b>rope</b> حبل</span>
+      <span class="word"><b>to play</b> يلعب</span>
+      <span class="word"><b>to run</b> يركض</span>
+      <span class="word"><b>to jump</b> يقفز</span>
+      <span class="word"><b>to climb</b> يتسلّق</span>
+    </div>
+    <div>
+      <h3>أستطيع / لا أستطيع</h3>
+      <p><span class="en">I can ride a bike.</span><br><span class="ar">أستطيع ركوب الدراجة.</span></p>
+      <p><span class="en">I can’t swim.</span><br><span class="ar">لا أستطيع السباحة.</span></p>
+      <p><span class="en">Let’s play football!</span><br><span class="ar">هيا نلعب كرة القدم!</span></p>
+      <p><span class="en">I am jumping.</span><br><span class="ar">أنا أقفز الآن.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="card tip">
+  <h2>🧠 زاوية القواعد السريعة</h2>
+  <div class="grid3">
+    <div><b>to be:</b><br>I <b>am</b> • He/She/It <b>is</b> • You/We/They <b>are</b></div>
+    <div><b>a / an:</b><br><span class="en">a ball</span> • <span class="en">an apple</span><br>قبل حرف متحرك نستخدم <b>an</b></div>
+    <div><b>الجمع:</b><br>book → books<br>box → boxes</div>
+  </div>
+  <p style="margin-top:8px;"><b>أسئلة مهمة:</b> <span class="en">What is it?</span> • <span class="en">Who is she?</span> • <span class="en">Where is my bag?</span> • <span class="en">How old are you?</span></p>
+</section>
+
+<section class="card page-break">
+  <h2>✏️ تمرين ١ — صِل الكلمة بمعناها</h2>
+  <table>
+    <tr><th>الإنجليزية</th><th>اختر المعنى الصحيح</th></tr>
+    <tr><td><span class="en">grandmother</span></td><td>أخت / جدة / عم</td></tr>
+    <tr><td><span class="en">clever</span></td><td>ذكي / طويل / مضحك</td></tr>
+    <tr><td><span class="en">kite</span></td><td>كرة / طائرة ورقية / حبل</td></tr>
+    <tr><td><span class="en">kitchen</span></td><td>مطبخ / حديقة / مدرسة</td></tr>
+  </table>
+
+  <h2>✏️ تمرين ٢ — املأ الفراغ</h2>
+  <p>استعمل: <b>am</b> • <b>is</b> • <b>are</b> • <b>can</b> • <b>There is</b> • <b>There are</b></p>
+  <ol>
+    <li>This ______ my brother.</li>
+    <li>She ______ nine years old.</li>
+    <li>______ two balls in the playground.</li>
+    <li>I ______ a book in my bag. <span class="ar">(أملأ بـ There is / There are)</span></li>
+    <li>I ______ jump and run.</li>
+  </ol>
+
+  <h2>✏️ تمرين ٣ — اكتب ثلاث جمل</h2>
+  <p>اكتب عن صديقك أو صديقتك: الاسم، العمر، صفة واحدة، شيء يستطيع فعله.</p>
+  <div class="qbox">1. ______________________________________________<br>2. ______________________________________________<br>3. ______________________________________________</div>
+
+  <h2>🔑 الإجابات النموذجية</h2>
+  <div class="answer">
+    <b>١:</b> grandmother = جدة • clever = ذكي • kite = طائرة ورقية • kitchen = مطبخ<br>
+    <b>٢:</b> 1. is • 2. is • 3. There are • 4. There is • 5. can<br>
+    <b>٣ (مثال):</b> <span class="en">This is Sami. He is ten. He is kind. He can play football.</span>
+  </div>
+</section>
+
+<div class="footer">
+  🌟 تذكّر: راجع ١٠ دقائق كل يوم أحسن من ساعتين في يوم واحد. بالتوفيق! 🇹🇳<br>
+  ورقة مراجعة مساعدة — راجعي الأستاذة/الأستاذ للتأكد من ترتيب الوحدات في مدرستك.
+</div>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+page 5, figure region 1 (x0=86, y0=72, x1=533, y1=208)
+
+100
+90
+80
+70
+60
+20
+72
+7:1
+6.5
+10
+口
+mmePaint(oavs)
+ExpErimentalGroupiMcanESom
+IControlGroup(Meantso)
+Graph-3: Pain Score Reduction Over 90 Days
+Interpretation: The Pain Score Reduction Over 9o Days table illustrates the effectiveness of the interventions in
+leviating pain in both the experimental and control groups at various time points. At baseline, both groups reported

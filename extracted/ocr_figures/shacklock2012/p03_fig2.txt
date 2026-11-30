@@ -1,0 +1,4 @@
+page 3, figure region 2 (x0=292, y0=128, x1=524, y1=302)
+
+C
+D

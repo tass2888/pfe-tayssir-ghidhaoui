@@ -1,0 +1,11 @@
+page 5, figure region 4 (x0=292, y0=469, x1=517, y1=566)
+
+Physio-pathologie
+Mécano-pathologie
+Niveau 1
+2
+3 a, b, c, d
+Figure 10. Traitement physiopathologique a un niveau bas
+(irritable) et la dysfonction mécanique a un niveau plus élevé
+(2 et 3a, b, c, et d) lorsque les tissus nerveux pourront tolérer
+des forces mecaniques [4]).

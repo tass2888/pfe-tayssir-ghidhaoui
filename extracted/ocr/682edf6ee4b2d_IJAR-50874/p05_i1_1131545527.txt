@@ -1,0 +1,17 @@
+90
+9.0
+80
+70
+60
+40
+30
+20
+7.2
+7.1
+10
+6.5
+3
+5
+口
+TmePoint(Oays)
+ExperimentalGraup(Mcansp)mControlGroup(MteantSD)

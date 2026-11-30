@@ -1,0 +1,56 @@
+page 8, figure region 2 (x0=45, y0=578, x1=537, y1=730)
+
+Neuralmobilisation
+Exercise
+MeanDifference
+MeanDifference
+Riskof Bias
+StudyorSubgroup
+Mean
+SD
+TotalMean
+SD TotalWeight
+IV,Fixed,95%CI
+IV,Fixed,95%CI
+ABCDEF
+3.2.1Wainnercluster
+Rajalaxmi2020
+49.86
+8.76
+1571.665.16
+15
+7.6%-21.80[26.95,-16.65]
+ieeeee
+Subtotal (95% CI)
+15
+15
+7.6%-21.80[-26.95,-16.65]
+Heterogeneity:Notapolicable
+Testforoveralleffect:Z=8.30(P<0.00001)
+3.2.20ther
+Pandey2021
+1.125
+0.161
+2219.753.54
+22
+92.4%-18.63[20.11,-17.14]
+Beeeee
+Subtotal(95%Cl)
+22
+22
+92.4%-18.63 [-20.11,-17.14]
+Heterogeneity:Not apolicable
+Testfor0veralleffect:Z=24.65(P<0.00001)
+Total (95% CI)
+37
+37100.0%-18.87[-20.29,-17.44]
+Heter0geneity:Chi²=1.35,df=1(P=0.25):P=26%
+-20
+-10
+10
+20
+Testforoveralleffect:Z=25.99(P0.00001)
+Favours[Neural mob]Favours[Exercise]
+Testforsubgroupdifferences:Chi²=1.35,df=1(P=0.25),F=26.0%
+Figure 7. Effectiveness of NM vs neck exercise on disability. Outcome measured immediately or 2 weeks post last treatment session (2-12 weeks after treatment
+commencement).

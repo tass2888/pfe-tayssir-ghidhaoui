@@ -1,0 +1,69 @@
+page 7, figure region 1 (x0=58, y0=67, x1=549, y1=220)
+
+Neuralmobilisation
+Notreatment
+Std.MeanDifference
+Std.MeanDifference
+RiskofBias
+StudyorSubqroup
+Mean
+SD
+TotalMean
+SDTotalWeight
+IV.Random.95%CI
+IV.Random,95%Cl
+ABCDEF
+1.2.1Wainnercluster
+Rodriguez-Sanz2017
+37.08
+11.4
+25
+58.62
+9.44
+27
+33.1%
+-2.03 [-2.71,-1.36]
+Rodriguez-Sanz2018
+30.13
+13.56
+23
+57.1
+10.51
+28
+32.7%
+-2.22[-2.93,-1.51]
+Subtotal (95% Cl)
+48
+55
+65.8%
+-2.12[-2.61,-1.63]
+Heterogeneity:Tau²=0.00;Chi²=0.13,df=1(P=0.72):F=0%
+Tesiforoveralleffect:Z=8.47(P0.00001)
+1.2.2Othor
+Nee2012
+17.8
+10.8
+38
+22.4
+10
+18
+34.2%
+-0.43[1.00,0.14]
+？
+Subtotal(95%Cl)
+38
+18
+34.2%
+-0.43 [-1.00,0.14]
+Heterogeneity:Notapplicable
+Tes1for0verall effect:Z=1.49(P=0.14)
+Total(95%CI)
+80
+73100.0%
+-1.55 [-2.72,-0.37]
+Heter0geneity:Tau²=0.97;Chi²=19.69,df=2（P<0.0001);²=90%
+Tes1foroveralleffect:Z=2.57（P=0.01)
+Favours[Neuralmob]Favours[Notreatment]
+Tes1for subgroup differences:ChF=19.56,df=1(P<0.00001),F=94.9%
+Figure 4. Effectiveness of NM vs no treatment on disability. Outcome measured immediately or 2 weeks post last treatment session (2-4 weeks after treatment
+commencement).

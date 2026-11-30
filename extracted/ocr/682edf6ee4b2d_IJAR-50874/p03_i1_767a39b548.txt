@@ -1,0 +1,23 @@
+45
+42.5
+43
+42.8
+40
+35
+30
+25.3
+26:1
+25.7
+25
+20
+I5
+8.5
+8
+8.3
+10
+5
+ExperimentalGroup(n=17)
+ControlGroup(nn18)
+Total(nn3s)
+Age(Years)
+BMi iDurationofSymptoms(Months)

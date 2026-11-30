@@ -1,0 +1,26 @@
+page 5, figure region 2 (x0=86, y0=461, x1=528, y1=662)
+
+100
+90
+06
+70
+60
+60
+55
+50
+45
+45
+40
+37
+4
+SE--SE
+30
+OE
+20
+10
+中
+3
+TimePoint(Davs)
+Experimental Group.MeanE-ControlGroupMean
+Graph-4: Range of Motion Improvement Over 90 Days
+rformance of the experimental and control groups at four different time points. At baseline, both groups ha

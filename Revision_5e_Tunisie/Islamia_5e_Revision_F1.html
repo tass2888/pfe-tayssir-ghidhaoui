@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مراجعة التربية الإسلامية - السنة الخامسة - الفصل الأول - تونس</title>
+<style>
+  @page { size: A4; margin: 11mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+    color: #1f2937;
+    direction: rtl;
+    background: #fffdf8;
+    font-size: 12.5px;
+    line-height: 1.85;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(circle at 12% 10%, rgba(16,185,129,.10) 0 75px, transparent 77px),
+      radial-gradient(circle at 88% 20%, rgba(245,158,11,.12) 0 60px, transparent 62px),
+      radial-gradient(circle at 45% 98%, rgba(14,124,134,.08) 0 95px, transparent 97px);
+  }
+  .hero {
+    background: linear-gradient(135deg, #065f46, #0e7c86 55%, #f59e0b);
+    color: #fff;
+    border-radius: 22px;
+    padding: 18px 22px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(6,95,70,.25);
+    margin-bottom: 14px;
+  }
+  .hero::after {
+    content: "✦  ☾  ✦  ☾  ✦";
+    position: absolute;
+    left: -8px;
+    bottom: -8px;
+    font-size: 40px;
+    opacity: .16;
+    letter-spacing: 10px;
+  }
+  .hero h1 { margin: 0 0 4px; font-size: 25px; font-weight: 800; }
+  .hero p { margin: 0; font-size: 13px; opacity: .96; }
+  .flag { position: absolute; left: 20px; top: 14px; font-size: 30px; }
+  .chips { margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    background: rgba(255,255,255,.22);
+    border: 1px solid rgba(255,255,255,.45);
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 13px 15px;
+    margin: 0 0 12px;
+    box-shadow: 0 4px 12px rgba(15,23,42,.06);
+    break-inside: avoid;
+  }
+  .card h2 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    color: #065f46;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card h3 { margin: 9px 0 4px; font-size: 13.5px; color: #0e7c86; }
+  .intro { background: #fff8e7; border-color: #fcd34d; }
+  .tip { background: #ecfdf5; border-color: #6ee7b7; }
+  .warn { background: #fff1f2; border-color: #fda4af; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; }
+  ul, ol { margin: 5px 0 5px 18px; padding: 0; }
+  li { margin: 3px 0; }
+  .badge {
+    display: inline-block;
+    background: linear-gradient(135deg,#f59e0b,#ef4444);
+    color: #fff;
+    border-radius: 999px;
+    padding: 3px 12px;
+    font-size: 11px;
+    font-weight: 800;
+  }
+  .ayat {
+    background: #f8fafc;
+    border: 2px solid #99f6e4;
+    border-radius: 14px;
+    padding: 10px 12px;
+    font-family: "Traditional Arabic", Tahoma, serif;
+    font-size: 17px;
+    line-height: 2;
+    color: #064e3b;
+    column-count: 2;
+    column-gap: 18px;
+  }
+  .ayah { break-inside: avoid; margin-bottom: 2px; }
+  .n {
+    display: inline-block;
+    background: #0e7c86;
+    color: #fff;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    text-align: center;
+    font-size: 10px;
+    font-family: Tahoma, sans-serif;
+    margin-left: 4px;
+  }
+  .hadith {
+    background: #f5f3ff;
+    border-right: 5px solid #7c3aed;
+    border-radius: 12px;
+    padding: 8px 11px;
+    margin: 7px 0;
+    font-size: 12.5px;
+  }
+  .hadith small { display: block; color: #6b7280; font-size: 10.5px; margin-top: 2px; }
+  .step {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 999px;
+    padding: 4px 10px;
+    margin: 3px;
+    font-size: 11.5px;
+  }
+  .step b {
+    background: #16a34a;
+    color: #fff;
+    border-radius: 50%;
+    width: 19px;
+    height: 19px;
+    line-height: 19px;
+    text-align: center;
+    font-size: 10px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 11.5px; margin-top: 6px; }
+  th { background: #065f46; color: #fff; padding: 6px 8px; text-align: right; }
+  td { padding: 6px 8px; border-bottom: 1px solid #e5e7eb; }
+  tr:nth-child(even) td { background: #f8fafc; }
+  .answer {
+    background: #ecfdf5;
+    border-right: 5px solid #16a34a;
+    border-radius: 10px;
+    padding: 8px 10px;
+    font-size: 11.5px;
+  }
+  .qbox {
+    background: #fffbeb;
+    border: 1px dashed #f59e0b;
+    border-radius: 10px;
+    padding: 8px 10px;
+    margin: 6px 0;
+  }
+  .footer {
+    text-align: center;
+    color: #6b7280;
+    font-size: 10.5px;
+    margin-top: 12px;
+    border-top: 1px dashed #d1d5db;
+    padding-top: 8px;
+  }
+  .page-break { break-before: page; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="flag">🇹🇳</div>
+  <h1>🌙 دليل مراجعة التربية الإسلامية</h1>
+  <p>السنة الخامسة ابتدائي • الفصل الأول (الفترة الأولى) • تونس</p>
+  <div class="chips">
+    <span class="chip">📖 الهدي القرآني: سورة البروج</span>
+    <span class="chip">🤝 الرفق وآداب الحديث</span>
+    <span class="chip">🕌 التوحيد والوضوء</span>
+  </div>
+</header>
+
+<section class="card intro">
+  <h2>📝 ملاحظة قبل البدء</h2>
+  <p>هذه ورقة <b>مراجعة مساعدة</b> جمعت أهم ما يُراجع في الفصل الأول حسب المقرر التونسي: <b>سورة البروج</b>، <b>الرفق وآداب الحديث</b>، <b>الإيمان بوحدانية الله</b>، <b>الوضوء</b>، مع لمحة عن <b>أركان الإسلام</b>. راجعي ترتيب الدروس مع معلمتك، فلكل مدرسة توزيعها الخاص.</p>
+</section>
+
+<section class="card">
+  <h2>📖 أولاً — الهدي القرآني: سورة البروج <span class="badge">مكية • ٢٢ آية</span></h2>
+  <div class="ayat">
+    <div class="ayah"><span class="n">١</span> بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلسَّمَآءِ ذَاتِ ٱلْبُرُوجِ</div>
+    <div class="ayah"><span class="n">٢</span> وَٱلْيَوْمِ ٱلْمَوْعُودِ</div>
+    <div class="ayah"><span class="n">٣</span> وَشَاهِدٍۢ وَمَشْهُودٍۢ</div>
+    <div class="ayah"><span class="n">٤</span> قُتِلَ أَصْحَٰبُ ٱلْأُخْدُودِ</div>
+    <div class="ayah"><span class="n">٥</span> ٱلنَّارِ ذَاتِ ٱلْوَقُودِ</div>
+    <div class="ayah"><span class="n">٦</span> إِذْ هُمْ عَلَيْهَا قُعُودٌۭ</div>
+    <div class="ayah"><span class="n">٧</span> وَهُمْ عَلَىٰ مَا يَفْعَلُونَ بِٱلْمُؤْمِنِينَ شُهُودٌۭ</div>
+    <div class="ayah"><span class="n">٨</span> وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ</div>
+    <div class="ayah"><span class="n">٩</span> ٱلَّذِى لَهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ وَٱللَّهُ عَلَىٰ كُلِّ شَيْءٍۢ شَهِيدٌ</div>
+    <div class="ayah"><span class="n">١٠</span> إِنَّ ٱلَّذِينَ فَتَنُوا۟ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ ثُمَّ لَمْ يَتُوبُوا۟ فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ ٱلْحَرِيقِ</div>
+    <div class="ayah"><span class="n">١١</span> إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ لَهُمْ جَنَّٰتٌۭ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ ۚ ذَٰلِكَ ٱلْفَوْزُ ٱلْكَبِيرُ</div>
+    <div class="ayah"><span class="n">١٢</span> إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ</div>
+    <div class="ayah"><span class="n">١٣</span> إِنَّهُۥ هُوَ يُبْدِئُ وَيُعِيدُ</div>
+    <div class="ayah"><span class="n">١٤</span> وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ</div>
+    <div class="ayah"><span class="n">١٥</span> ذُو ٱلْعَرْشِ ٱلْمَجِيدُ</div>
+    <div class="ayah"><span class="n">١٦</span> فَعَّالٌۭ لِّمَا يُرِيدُ</div>
+    <div class="ayah"><span class="n">١٧</span> هَلْ أَتَىٰكَ حَدِيثُ ٱلْجُنُودِ</div>
+    <div class="ayah"><span class="n">١٨</span> فِرْعَوْنَ وَثَمُودَ</div>
+    <div class="ayah"><span class="n">١٩</span> بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكَذِيبٍۢ</div>
+    <div class="ayah"><span class="n">٢٠</span> وَٱللَّهُ مِن وَرَآئِهِم مُّحِيطٌۢ</div>
+    <div class="ayah"><span class="n">٢١</span> بَلْ هُوَ قُرْءَانٌۭ مَّجِيدٌۭ</div>
+    <div class="ayah"><span class="n">٢٢</span> فِى لَوْحٍۢ مَّحْفُوظٍۭ</div>
+  </div>
+  <div class="grid2" style="margin-top:8px;">
+    <div>
+      <h3>معاني كلمات مهمة</h3>
+      <ul>
+        <li><b>البروج:</b> منازل النجوم في السماء.</li>
+        <li><b>اليوم الموعود:</b> يوم القيامة.</li>
+        <li><b>أصحاب الأخدود:</b> قوم آمنوا بالله فعذّبهم الكافرون بالنار.</li>
+        <li><b>الغفور الودود:</b> كثير المغفرة، يحبّ عباده الصالحين.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>فوائد من السورة</h3>
+      <ul>
+        <li>الله تعالى له ملك السماوات والأرض، وهو على كل شيء شهيد.</li>
+        <li>من آمن وعمل الصالحات له جنات تجري من تحتها الأنهار.</li>
+        <li>القرآن الكريم محفوظ في لوح محفوظ.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>🤝 ثانياً — الرفق وآداب الحديث <span class="badge">خلق المسلم</span></h2>
+  <div class="hadith">
+    «إنَّ اللهَ رَفِيقٌ يُحِبُّ الرِّفقَ في الأمرِ كُلِّه»
+    <small>رواه البخاري ومسلم — معناه: الله يحبّ اللطف والسهولة في كل أمورنا.</small>
+  </div>
+  <div class="hadith">
+    «مَن كان يُؤمِنُ باللهِ واليومِ الآخِرِ فَلْيَقُلْ خَيراً أو لِيَصمُت»
+    <small>رواه البخاري ومسلم — لا نتكلم إلا بكلمة طيبة أو نُحسن الصمت.</small>
+  </div>
+  <div class="hadith">
+    «لا يُؤمِنُ أحدُكُم حتى يُحِبَّ لأخيهِ ما يُحِبُّ لنفسِه»
+    <small>رواه البخاري ومسلم — نحبّ لإخوتنا الخير كما نحبّه لأنفسنا.</small>
+  </div>
+  <div class="grid3" style="margin-top:8px;">
+    <div class="tip" style="border:1px solid #6ee7b7;border-radius:10px;padding:6px 9px;">😊 ابتسم لأخيك</div>
+    <div class="tip" style="border:1px solid #6ee7b7;border-radius:10px;padding:6px 9px;">🗣️ قل «السلام عليكم»</div>
+    <div class="tip" style="border:1px solid #6ee7b7;border-radius:10px;padding:6px 9px;">🚫 لا تَسخر من أحد</div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>🕌 ثالثاً — الإيمان بوحدانية الله <span class="badge">العقيدة</span></h2>
+  <div class="grid2">
+    <div>
+      <ul>
+        <li>الله تعالى <b>واحد</b>، لا شريك له، ولا مثيل له.</li>
+        <li>هو الخالقُ لكل شيء، وهو القادرُ على كل شيء.</li>
+        <li>نؤمن بملائكته، وكتبه، ورسله، واليوم الآخر، والقدر خيره وشرّه.</li>
+      </ul>
+    </div>
+    <div class="warn" style="border:1px solid #fda4af;border-radius:10px;padding:6px 9px;">
+      ⚠️ الشركُ أن نجعل لله شريكاً في عبادته، أو نعتقد أن أحداً يملك النفع والضرّ من دون الله. المسلم يُخلص العبادةَ لله وحده.
+    </div>
+  </div>
+  <h3>أركان الإسلام الخمسة</h3>
+  <div>
+    <span class="step"><b>١</b> شهادة أن لا إله إلا الله وأن محمداً رسول الله</span>
+    <span class="step"><b>٢</b> إقام الصلاة</span>
+    <span class="step"><b>٣</b> إيتاء الزكاة</span>
+    <span class="step"><b>٤</b> صوم رمضان</span>
+    <span class="step"><b>٥</b> حجّ البيت لمن استطاع إليه سبيلاً</span>
+  </div>
+</section>
+
+<section class="card">
+  <h2>💧 رابعاً — الوضوء <span class="badge">العبادات</span></h2>
+  <p>الوضوءُ طهارةٌ شرعيةٌ بالماء، وهو <b>شرط لصحة الصلاة</b>. قال تعالى: <b>«يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قُمْتُمْ إِلَى ٱلصَّلَوٰةِ فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ وَٱمْسَحُوا۟ بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى ٱلْكَعْبَيْنِ»</b> (المائدة: ٦).</p>
+  <h3>خطوات الوضوء بالترتيب</h3>
+  <div>
+    <span class="step"><b>١</b> النيّة</span>
+    <span class="step"><b>٢</b> غسل اليدين</span>
+    <span class="step"><b>٣</b> المضمضة</span>
+    <span class="step"><b>٤</b> الاستنشاق والاستنثار</span>
+    <span class="step"><b>٥</b> غسل الوجه</span>
+    <span class="step"><b>٦</b> غسل الذراعين إلى المرفقين</span>
+    <span class="step"><b>٧</b> مسح الرأس</span>
+    <span class="step"><b>٨</b> غسل القدمين إلى الكعبين</span>
+  </div>
+  <p class="tip" style="border:1px solid #6ee7b7;border-radius:10px;padding:6px 9px;margin-top:8px;">
+    💡 بعد الوضوء نقول: <b>«أشهد أن لا إله إلا الله وحده لا شريك له، وأشهد أن محمداً عبده ورسوله»</b> ثم <b>«اللهم اجعلني من التوابين واجعلني من المتطهرين»</b>.
+  </p>
+</section>
+
+<section class="card page-break">
+  <h2>✏️ تمرين ١ — أكمل الآيات</h2>
+  <ol>
+    <li>وَٱلسَّمَآءِ ذَاتِ ____________.</li>
+    <li>وَٱللَّهُ عَلَىٰ كُلِّ شَيْءٍ ____________.</li>
+    <li>وَهُوَ ٱلْغَفُورُ ____________.</li>
+    <li>بَلْ هُوَ قُرْءَانٌۭ مَّجِيدٌۭ ____________.</li>
+  </ol>
+
+  <h2>✏️ تمرين ٢ — ضع علامة ✓ أو ✗</h2>
+  <table>
+    <tr><th>العبارة</th><th>✓ / ✗</th></tr>
+    <tr><td>سورة البروج سورة مدنية.</td><td>……</td></tr>
+    <tr><td>الرفق خلق يحبّه الله تعالى.</td><td>……</td></tr>
+    <tr><td>الوضوء شرط لصحة الصلاة.</td><td>……</td></tr>
+    <tr><td>يُستحبّ أن نقول الكلمة الطيبة أو نصمت.</td><td>……</td></tr>
+  </table>
+
+  <h2>✏️ تمرين ٣ — رتّب خطوات الوضوء</h2>
+  <p>مسح الرأس — غسل الوجه — النية — غسل القدمين — غسل الذراعين</p>
+  <div class="qbox">الترتيب الصحيح: ١. ______ ٢. ______ ٣. ______ ٤. ______ ٥. ______</div>
+
+  <h2>✏️ تمرين ٤ — أجب باختصار</h2>
+  <ol>
+    <li>ما معنى «اليوم الموعود» في سورة البروج؟</li>
+    <li>ما أركان الإسلام الخمسة؟</li>
+  </ol>
+
+  <h2>🔑 الإجابات النموذجية</h2>
+  <div class="answer">
+    <b>١:</b> 1. ٱلْبُرُوجِ • 2. شَهِيدٌ • 3. ٱلْوَدُودُ • 4. فِى لَوْحٍۢ مَّحْفُوظٍۭ<br>
+    <b>٢:</b> ✗ / ✓ / ✓ / ✓<br>
+    <b>٣:</b> النية → غسل الوجه → غسل الذراعين → مسح الرأس → غسل القدمين<br>
+    <b>٤:</b> 1. يوم القيامة. 2. الشهادتان، الصلاة، الزكاة، صوم رمضان، الحج لمن استطاع.
+  </div>
+</section>
+
+<div class="footer">
+  🌙 تذكّر: «إن الله رفيق يحب الرفق» — ابدأ مراجعتك بكلمة طيبة، واختم بدعاء قصير. بالتوفيق! 🇹🇳<br>
+  ورقة مراجعة مساعدة — راجعي المعلم/المعلمة للتأكد من ترتيب الدروس في مدرستك.
+</div>
+
+</body>
+</html>

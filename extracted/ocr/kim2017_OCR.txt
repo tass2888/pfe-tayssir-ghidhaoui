@@ -1,0 +1,89 @@
+--- p03_i1_d94fd4bbe8.jpg (1654x1419) ---
+Assessed for eligibility (n=40)
+Enrollment
+Excluded (n=10)
+Notmceting inchusioncriteria(n=6)
+Declincd to participate (n=4)
+Randomized(n=30)
+Allocation
+Allocatcdtointcrvcntion group 1 (n=15)
+Allocatcd tointcrvcntion group 2 (n=15)
+(manual cervical traction with neural
+(manual cervical traction + conventional
+mobilization + convcntional therapy)
+therapy)
+4weck,3timeperweek
+4week, 3 time per week
+Reassessment
+Discontinued intervention
+Discontinued intervention
+(Declined toparticipate)(n=0)
+(Declined to participate) (n=0)
+4week, 3 time per week
+4weck, 3 time per week
+Analysis
+Analysis (n=15)
+Analysis (n=15)
+
+--- p04_i1_728db0c178.jpg (1890x3102) ---
+居届昌
+(A)
+(B)
+
+--- p05_i1_cb3ea4c98b.jpg (3650x971) ---
+(A)
+(B)
+(C)
+
+--- p06_i1_2bbe01727b.jpg (1478x2918) ---
+9
+8
+(scores)
+7
+6
+NPRS 
+5
+4
+3
+2
+1
+0
+0
+4
+8
+weeks
+30
+NMCT
+MCT
+25
+干
+20
+(scores)
+±
+15
+NDI
+10
+5
+0
+4
+8
+weeks
+
+--- p06_i2_5f6400cdf8.jpg (1297x1274) ---
+35
+NMCT
+(seconds)
+MCT
+30
+Deep Flexor Endurance 
+25
+工
+20
+15
+T
+10
+士
+5
+0
+8
+weeks

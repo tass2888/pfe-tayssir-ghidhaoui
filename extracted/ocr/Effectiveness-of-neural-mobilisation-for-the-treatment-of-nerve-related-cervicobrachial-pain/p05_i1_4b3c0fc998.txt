@@ -1,0 +1,66 @@
+Riskofbiasdomains
+D1
+D2
+D3
+D4
+D5
+Overall
+Abhilashetal2018
+AbuShadyetal2020
+Anwaretal2016
+X
+X
+Anwaretal2015
+X
+X
+X
+Barotetal2020
+X
+Coppieterset al 2003
++
+Dhuriyaetal2021
++
+Gupta etal2012
+X
+X
+X
+Ibrahimetal2019andIbrahimetal2021
+Kayiranetal2021
+Khatwanietal2015
+Kimetal2017
+Kumaretal2010
+X
+X
+Study
+Marksetal2011
+Naretal2014
+十
+Neeetal2012
+Pallewaretal2021andRavaletal2014
+Pandeyetal2021
+Rafiq etal2021
+Rajalaxmi etal 2020
+Ranganathetal2018
+X
+X
+Rodriguez-Sanz et al 2017
+X
+Rodriguez-Sanzetal2018
+X
+X
+Sanz et al2018
+X
+Savvaetal2021
+Srinivasulu etal2021
+X
+Sudhakaretal2022
+Domains:
+Judgement
+D1:Biasarisingfrom therandomizationprocess.
+D2:Biasduetodeviatonsfromintendedintervention.
+High
+D3:Biasduetomissirgoutcomedata.
+Some concems
+D4:Biasinmeasurementoftheoutcome.
+D5:Biasinselectionof thereportedresult.
+Low

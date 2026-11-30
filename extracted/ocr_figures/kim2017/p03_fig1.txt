@@ -1,0 +1,30 @@
+page 3, figure region 1 (x0=137, y0=116, x1=458, y1=392)
+
+Assessed for eligibility (n=40)
+Enrollment
+Excluded (n=10)
+Not meeting inchusion criteria(n=6)
+Declined to participate (n=4)
+Randomized(n=30)
+Allocation
+Allocatcdtointcrvcntiongroup1 (n=15)
+Allocated to intervention group 2 (n=15)
+(manual cervical traction with neural
+(manual cervicaltraction+conventional
+mobilization + convcntional thcrapy)
+thcrapy)
+4week,3timeperweek
+4week,3 timeperweek
+Reassessment
+Discontinued intervention
+Discontinuedinn atin
+(Declined to participate) (n=0)
+(Declined to pa acipa) (n=0)
+4week,3 time perweek
+4weck, 3 ib. Pr : weck
+Analysis
+Analysis (n=15)
+Analysis (n=15)
+Fig. 1. Flow chart oi the subjects.
+rvical flexion and extension and cerv
+lized as the measurement unit. After re

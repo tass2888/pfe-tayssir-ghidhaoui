@@ -1,0 +1,28 @@
+page 6, figure region 1 (x0=336, y0=116, x1=501, y1=442)
+
+10
+9
+8
+(scores)
+7
+9
+NPRS 
+5
+3
+2
+0
+8
+weeks
+30
+NMCT
+-O-MCT
+25
++
+(scores)
+20
+15
+5
+0
+8
+weeks
+Comparison of numeral pain rating scale and neck dis

@@ -1,0 +1,26 @@
+page 4, figure region 1 (x0=86, y0=199, x1=541, y1=359)
+
+50
+46.5
+45
+45
+40
+SE
+SVE
+35
+30
+25
+20
+15
+10
+7.2
+7.1
+口
+PoinScone (vAs)
+RanpoofMotiontoenrces)
+FunctionalScoretDAsH)
+EkperlmentalGroup(n=iz)
+ComlrolGroupln=1B)
+Graph 2: Baseline Assessment Results
+Interpretation: The Baseline Assessment Results table summarizes the initial health status of the 40 participants
+fore the intervention began. It includes demographic data such as age and gender, which help contextualize the

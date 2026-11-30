@@ -1,0 +1,78 @@
+page 7, figure region 2 (x0=58, y0=569, x1=549, y1=739)
+
+Neuralmobilisation
+Traction
+MeanDifference
+MeanDifference
+RiskofBias
+StudyorSubgroup
+Mean
+SD
+TotalMean
+SDTotalWeightIV,Random,95%CI
+IV,Random,95%CI
+ABCDEF
+2.1.1Wainnercluster
+Anwar2016
+1.68
+0.526
+20
+2.68
+0.526
+20
+26.1%
+-1.00 [-1.33,-0.67]
+Barot2020
+2.22
+0.44
+9
+3.44
+0.72
+9
+24.9%
+-1.22[1.77,-0.67]
+Raval2014
+2.45
+1.01
+20
+2.83
+0.87
+20
+24.6%
+-0.38[-0.96,0.20]
+?？？？？
+Subtotal(95%CI)
+49
+49
+75.6%
+-0.89 [-1.31,-0.47]
+He:er0geneity:Tau²=0.08;Chi²=4.64,df=2（P=0.10);F=57%
+Testforoveralleffect:Z=4.16(P<0.0001)
+2.1.2 0ther
+Khatwani2015
+2.93
+1.1
+15
+1.60.507
+15
+24.4%
+1.33 [0.72.1.94]
+?？？？?？
+Subtotal (95%CI)
+15
+15
+24.4%
+1.33 [0.72, 1.94]
+He:erogeneity:Notapplicable
+Testfor overalleffect:Z=4.25（P<0.0001)
+Tolal (95% CI)
+64
+64100.0%
+-0.33[-1.35,0.68]
+He:er0geneity:Tau²=1.00;Chi²=49.27,df=3（P<0.00001):P=94%
+-1
+0
+Testforoveralleffect:Z=0.64（P=0.52)
+Favours[Neuralmob]Favours[Traclion]
+Testforsubgroupdifferences:Chi²=34.35,df=1（P<0.00001),F=97.1%
+Figure 5. Effectiveness of NM vs cervical traction on pain. Outcome measured post last treatment session (2-4 weeks after treatment commencement).

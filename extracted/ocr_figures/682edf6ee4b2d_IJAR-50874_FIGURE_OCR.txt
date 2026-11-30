@@ -1,0 +1,141 @@
+--- page 3 / figure region 1 ---
+45
+47.5
+43
+42.8
+35
+30
+25.3
+26.1
+25.7
+25
+20
+15
+8.5
+日
+E8
+10
+5
+Experimental Group (n-17)
+ContralGroup (no18)
+(SE=u)5o1
+Age(Years)
+BMiOuration.ofSvmptoms(Months)
+Graph-1: Participant Demographics
+Interpretation: This table provides a comprehensive overview of the demographic characteristics of the
+rticipants in the study. The average age, gender distribution, and baseline characteristics (such as pain le
+
+--- page 4 / figure region 1 ---
+50
+46.5
+45
+45
+40
+SE
+SVE
+35
+30
+25
+20
+15
+10
+7.2
+7.1
+口
+PoinScone (vAs)
+RanpoofMotiontoenrces)
+FunctionalScoretDAsH)
+EkperlmentalGroup(n=iz)
+ComlrolGroupln=1B)
+Graph 2: Baseline Assessment Results
+Interpretation: The Baseline Assessment Results table summarizes the initial health status of the 40 participants
+fore the intervention began. It includes demographic data such as age and gender, which help contextualize the
+
+--- page 5 / figure region 1 ---
+100
+90
+80
+70
+60
+20
+72
+7:1
+6.5
+10
+口
+mmePaint(oavs)
+ExpErimentalGroupiMcanESom
+IControlGroup(Meantso)
+Graph-3: Pain Score Reduction Over 90 Days
+Interpretation: The Pain Score Reduction Over 9o Days table illustrates the effectiveness of the interventions in
+leviating pain in both the experimental and control groups at various time points. At baseline, both groups reported
+
+--- page 5 / figure region 2 ---
+100
+90
+06
+70
+60
+60
+55
+50
+45
+45
+40
+37
+4
+SE--SE
+30
+OE
+20
+10
+中
+3
+TimePoint(Davs)
+Experimental Group.MeanE-ControlGroupMean
+Graph-4: Range of Motion Improvement Over 90 Days
+rformance of the experimental and control groups at four different time points. At baseline, both groups ha
+
+--- page 6 / figure region 1 ---
+100
+90
+9品0
+80
+60
+60
+46.5
+50
+459
+1
+42
+38
+40
+35
+30
+30
+25
+20
+15
+16
+2
+TimePolnt (pavs)
+FxoerimentalGroup MeanLControlGrouptMeanMean
+Graph-5: Functional Score Changes Over 90 Days
+Interpretation: The data on Quality of Life Improvement Over 90 Days compares the changes in quality of life
+ores between the experimental and control groups at four key time points. At baseline, the experimental group had :
+
+--- page 8 / figure region 1 ---
+SE
+3
+35
+32
+OE
+20
+15
+19098680086610089009059058909690909890061890909069090900900569106390689090905890%
+1234567:89101112-1314151617.1819202122232425:26-272829303132333435
+Weekl
+Experimental Group Compliance (%)  Control Group Compliance(%)
+Graph-6: Weekly Intervention Compliance
+Interpretation: The Weekly Intervention Compliance table presents the adherence rates of both the experime
+d control groups to the intervention over a 35-week period. In Week 1, the experimental group achieve

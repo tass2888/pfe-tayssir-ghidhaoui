@@ -1,0 +1,84 @@
+page 8, figure region 1 (x0=45, y0=67, x1=537, y1=233)
+
+Neuralmobilisation
+Traction
+MeanDifferenice
+MeanDifference
+RiskofBias
+StudyorSubgroup
+Mean
+SD
+Total
+Mean
+SD
+TotalWeight
+IV,Random,95%CI
+IV,Random,95%CI
+ABCDEF
+2.2.1Wainnercluster
+Abhilash 2018
+31.33
+6.07
+15
+47.7336.4527
+15
+25.0%-16.40 [-20.89,-11.92]
+??
+Anwar2016
+10.33
+5.936
+20
+36.84
+13.994
+20
+24.0%-26.51[-33.17,-19.85]
+??？?
+Raval2014
+23.8
+6.61
+20
+25
+6.6
+20
+25.2%
+-1.20 [5.29, 2.89]
+?？？?？
+Subtotal(95%Cl)
+55
+55
+74.2%-14.52[-28.54,-0.50]
+Heter0geneity:Tau²=146.59;Chi²=48.38,df=2（P<0.00001):P=96%
+Testfor overall efect:Z=2.03(P=0.04)
+2.2.20ter
+Khatwani2015
+14.67
+2.69
+15
+12
+3.117
+15
+25.8%
+2.67 [0.59, 4.75]
+Subiotal(95%Cl)
+15
+15
+25.8%
+2.67 [0.59, 4.75]
+Heterogeneity:Notapplicable
+Testforoverall effect:Z=2.51(P=0.01)
+Total (95% C1)
+70
+70100.0%
+-10.09[-21.99.1.81]
+Heter0geneity:Tau²=141.97;Chi²=110.87,df=3（P<0.00001):P=97%
+-20
+-10
+0
+10
+20
+Testforoverall effect:Z=1.66(P=0.10)
+Fayours[Neuralmob]Favours[traction]
+Testforsubgroupdifferences:Chi²=5.65,df=1(P=0.02),=82.3%
+Figure 6. Effectiveness of NM vs cervical traction on disability. Outcome measured post last treatment session (2-4 weeks after treatment commencement)
+3.4.4.2.Disability
+reach statistical significance (P = O.o6) (sensitivity analysis was

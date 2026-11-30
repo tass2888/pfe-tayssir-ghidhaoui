@@ -1,0 +1,16 @@
+page 8, figure region 1 (x0=86, y0=84, x1=519, y1=368)
+
+SE
+3
+35
+32
+OE
+20
+15
+19098680086610089009059058909690909890061890909069090900900569106390689090905890%
+1234567:89101112-1314151617.1819202122232425:26-272829303132333435
+Weekl
+Experimental Group Compliance (%)  Control Group Compliance(%)
+Graph-6: Weekly Intervention Compliance
+Interpretation: The Weekly Intervention Compliance table presents the adherence rates of both the experime
+d control groups to the intervention over a 35-week period. In Week 1, the experimental group achieve

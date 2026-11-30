@@ -1,0 +1,69 @@
+page 5, figure region 1 (x0=88, y0=67, x1=518, y1=729)
+
+Riskofbiasdomains
+D1
+D2
+D3
+D4
+D5
+Overall
+Abhilashet al2018
+AbuShadyetal2020
+Anwaretal2016
+X
+X
+Anwaretal2015
+X
+X
+Barotetal2020
+X
+X
+Coppieterset al 2003
++
+Dhuriya et al2021
+Guptaetal2012
+Ibrahimetal2019andIbrahimetal2021
+Kayiran et al2021
+Khatwanietal2015
+Kimetal2017
+Kumaretal2010
+X
+X
+Study
+Marksetal2011
+十
+十
+Naret al2014
+Neeetal2012
+X
+X
+Pallewaretal2021andRavaletal2014
++
+Pandeyet al2021
+Rafiq et al2021
+Rajalaxmietal2020
+Ranganath et al 2018
+Rodriguez-Sanzetal 2017
+X
+Rodriguez-Sanzetal2018
+X
+X
+Sanzetal2018
+X
+X
+Savvaetal2021
++
+Srinivasuluetal2021
+X
+Sudhakaretal2022
+Domains:
+Judgement
+D1:Bias arising from therandomizationprocess.
+D2:Biasduetodeviatonsfromintended intervention.
+High
+D3:Biasdue tomissirg outcome data.
+Some concems
+D4:Biasinmeasurementof theoutcome.
+D5:Biasinselectionof thereportedresult.
+Low
+Results of the methodological quality assessment using Cochrane's Risk-of-Bias 2.

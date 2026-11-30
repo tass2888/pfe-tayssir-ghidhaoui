@@ -1,0 +1,27 @@
+page 3, figure region 1 (x0=86, y0=518, x1=522, y1=666)
+
+45
+47.5
+43
+42.8
+35
+30
+25.3
+26.1
+25.7
+25
+20
+15
+8.5
+日
+E8
+10
+5
+Experimental Group (n-17)
+ContralGroup (no18)
+(SE=u)5o1
+Age(Years)
+BMiOuration.ofSvmptoms(Months)
+Graph-1: Participant Demographics
+Interpretation: This table provides a comprehensive overview of the demographic characteristics of the
+rticipants in the study. The average age, gender distribution, and baseline characteristics (such as pain le
