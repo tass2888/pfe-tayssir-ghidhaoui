@@ -1,0 +1,1025 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neurodynamic mobilisation in cervicalgia — PFE defence</title>
+  <meta name="description" content="Interactive PFE presentation: conventional physiotherapy with and without neurodynamic mobilisation in cervicalgia. Draft protocol, placeholders marked.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#slide-1">Skip to the first slide</a>
+
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <div class="utility" role="group" aria-label="Presentation tools">
+    <button class="utility__btn" id="btnOverview" type="button" title="Slide overview (O)" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+      <span>Overview</span>
+    </button>
+    <button class="utility__btn" id="btnNotes" type="button" title="Speaker notes (N)" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4Z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+      <span>Notes</span>
+    </button>
+    <button class="utility__btn utility__btn--icon" id="btnFull" type="button" title="Fullscreen (F)" aria-label="Toggle fullscreen">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+  </div>
+
+  <main class="viewport" id="viewport">
+    <div class="stage" id="stage">
+
+      <!-- 1 · TITLE -->
+      <section class="slide slide--title" id="slide-1" data-title="Title" data-section="Opening" aria-hidden="false">
+        <div class="title__wash" aria-hidden="true"></div>
+        <img class="title__mark" src="assets/nerve-mark.svg" alt="" aria-hidden="true">
+        <div class="title__grid">
+          <div class="title__main">
+            <p class="eyebrow eyebrow--light"><span class="eyebrow__dot"></span>Travail de fin d'études · Kinésithérapie</p>
+            <h1>Neurodynamic mobilisation in the management of cervicalgia</h1>
+            <p class="title__sub">Conventional physiotherapy with and without neurodynamic mobilisation — a two-arm study based on the Butler–Shacklock approach.</p>
+            <p class="ph ph--light">Final approved title — supervisor to confirm</p>
+
+            <dl class="title__meta">
+              <div><dt>Student</dt><dd>Tayssir Ghidhaoui</dd></div>
+              <div><dt>Programme</dt><dd>Third-year physiotherapy · UPSAT Sousse</dd></div>
+              <div><dt>Supervisors</dt><dd>Emna Toulgui · Sofiene Benhaj Khalifa</dd></div>
+              <div><dt>Academic year</dt><dd>2026–2027</dd></div>
+            </dl>
+          </div>
+
+          <aside class="title__aside">
+            <div class="logo-ph">
+              <span class="logo-ph__mark" aria-hidden="true">UPSAT</span>
+              <span class="logo-ph__text">Insert approved<br>university logo</span>
+            </div>
+            <p class="title__status"><span class="dot"></span>Protocol presentation<br><span>Draft — not yet approved</span></p>
+          </aside>
+        </div>
+
+        <footer class="title__foot">
+          <span>Soutenance de PFE · Sousse</span>
+          <span class="title__hint">Use <kbd>←</kbd><kbd>→</kbd> to navigate · <kbd>O</kbd> overview · <kbd>N</kbd> notes</span>
+        </footer>
+
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 30 seconds.</strong> Good morning. My name is Tayssir Ghidhaoui, a third-year physiotherapy student at UPSAT Sousse. My supervisors are Dr Emna Toulgui and Dr Sofiene Benhaj Khalifa.</p>
+          <p>This presentation sets out the protocol for my final-year project: a two-arm study comparing conventional physiotherapy alone with the same programme plus neurodynamic mobilisation in people with cervicalgia of neural origin.</p>
+          <p>Please read this as a protocol presentation. The title, sample size and several protocol details still require supervisor approval, and no results are being presented today.</p>
+        </div>
+      </section>
+
+      <!-- 2 · CLINICAL CONTEXT -->
+      <section class="slide" id="slide-2" data-title="Clinical context" data-section="01 · Clinical context" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>01 · Clinical context</p>
+          <h2>Neck pain is common. Nerve-related arm pain is a different clinical problem.</h2>
+        </header>
+        <div class="slide__body split split--55">
+          <div class="stack">
+            <div class="point">
+              <span class="point__num">01</span>
+              <div><h3>Pain, stiffness, limited movement</h3><p>Cervicalgia can restrict rotation, side-bending and extension, and interfere with sleep, driving, desk work and exercise.</p></div>
+            </div>
+            <div class="point">
+              <span class="point__num">02</span>
+              <div><h3>Symptoms may extend beyond the neck</h3><p>In some patients, pain or paraesthesia spreads to the shoulder, arm or hand. That pattern deserves a careful neural examination.</p></div>
+            </div>
+            <div class="point">
+              <span class="point__num">03</span>
+              <div><h3>Function matters more than the label</h3><p>Assessment must connect symptoms to the movements, tasks and participation restrictions that matter to the patient.</p></div>
+            </div>
+          </div>
+          <figure class="figure figure--nerve">
+            <img src="assets/nerve-pathway.svg" alt="Simplified schematic of the cervical roots, brachial plexus and nerve pathway to the hand, with labels for the cervical roots, neural interface and referred symptoms.">
+            <figcaption>Educational schematic — not an anatomical or diagnostic image.</figcaption>
+          </figure>
+        </div>
+        <div class="callout callout--teal">
+          <strong>Scope of this project.</strong> The study concerns the subgroup in whom neural mechanosensitivity is clinically relevant — not every presentation of neck pain.
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 45 seconds.</strong> Cervicalgia is a frequent reason for physiotherapy consultation. Most people improve, but the clinical picture is broad: some have local neck pain and stiffness, while others have symptoms that radiate into the shoulder, arm or hand.</p>
+          <p>The schematic is deliberately simple. It shows the cervical roots, the brachial plexus and the nerve pathway to the hand, together with the mechanical interfaces the nerve crosses. It is not a diagnostic image.</p>
+          <p>The important message is that radiating arm pain is not automatically radiculopathy. It deserves a proper examination, and that distinction frames the whole project.</p>
+        </div>
+      </section>
+
+      <!-- 3 · POPULATION -->
+      <section class="slide" id="slide-3" data-title="Clarifying the population" data-section="01 · Clinical context" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>01 · Clinical context</p>
+          <h2>Three related terms — related, but not interchangeable.</h2>
+        </header>
+        <div class="slide__body">
+          <div class="compare">
+            <article class="compare__col">
+              <span class="compare__tag">Common</span>
+              <h3>Non-specific cervicalgia</h3>
+              <p>Local neck pain and stiffness without a clear dermatomal or neuropathic pattern.</p>
+              <p class="compare__note">Managed with education, activity and exercise. Not the target population by itself.</p>
+            </article>
+            <article class="compare__col compare__col--focus">
+              <span class="compare__tag compare__tag--teal">Working focus</span>
+              <h3>Cervicobrachial pain</h3>
+              <p>Neck pain with shoulder or arm symptoms. It may be neural in origin, but it is not necessarily radicular.</p>
+              <p class="compare__note">The project targets the subgroup with clinical evidence of neural mechanosensitivity.</p>
+            </article>
+            <article class="compare__col">
+              <span class="compare__tag">Specific</span>
+              <h3>Cervical radiculopathy</h3>
+              <p>Involvement of a cervical nerve root, with dermatomal or myotomal findings and clinical–imaging correlation.</p>
+              <p class="compare__note">A positive neurodynamic test alone does not establish this diagnosis.</p>
+            </article>
+          </div>
+
+          <div class="target-band">
+            <div>
+              <span class="target-band__label">Population to confirm</span>
+              <p><strong>Adults with cervicobrachial pain of neural origin</strong>, in a C5–T1 distribution, with clinical signs of neural mechanosensitivity.</p>
+            </div>
+            <div class="target-band__chips">
+              <span class="ph">Age range — to confirm</span>
+              <span class="ph">Symptom duration — to confirm</span>
+            </div>
+          </div>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 1 minute.</strong> These three labels are often used loosely. Non-specific cervicalgia is neck pain without a clear neuropathic pattern. Cervicobrachial pain means neck pain with arm symptoms; it can be neural, but it can also come from the shoulder or other structures. Cervical radiculopathy is more specific: it implies nerve-root involvement with compatible clinical findings.</p>
+          <p>The working population is adults with cervicobrachial pain of neural origin in a C5–T1 distribution. The exact age range, duration threshold and diagnostic criteria are not yet approved, so they remain explicit placeholders.</p>
+          <p>I want to be clear on one point: a positive upper-limb neurodynamic test supports neural mechanosensitivity. It does not, by itself, diagnose radiculopathy.</p>
+        </div>
+      </section>
+
+      <!-- 4 · RATIONALE -->
+      <section class="slide" id="slide-4" data-title="Clinical problem and rationale" data-section="01 · Clinical context" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>01 · Clinical context</p>
+          <h2>Why add neurodynamic mobilisation to conventional care?</h2>
+        </header>
+        <div class="slide__body">
+          <div class="logic">
+            <article class="logic__step">
+              <span class="logic__num">1</span>
+              <h3>Selected patients show mechanosensitivity</h3>
+              <p>Movement, compression or tension reproduces their arm symptoms, and structural differentiation supports a neural component.</p>
+            </article>
+            <span class="logic__arrow" aria-hidden="true">→</span>
+            <article class="logic__step">
+              <span class="logic__num">2</span>
+              <h3>Conventional care addresses the whole picture</h3>
+              <p>Education, cervical mobility, strengthening, scapular control and graded activity remain the foundation for both groups.</p>
+            </article>
+            <span class="logic__arrow" aria-hidden="true">→</span>
+            <article class="logic__step logic__step--accent">
+              <span class="logic__num">3</span>
+              <h3>Neurodynamics targets neural tolerance</h3>
+              <p>Sliders and tensioners aim to restore comfortable neural excursion and load tolerance — but their added value is still uncertain.</p>
+            </article>
+          </div>
+
+          <div class="caution-row">
+            <div class="caution">
+              <span class="caution__icon" aria-hidden="true">!</span>
+              <p><strong>Mechanisms are not assumptions.</strong> We do not claim that every participant has nerve compression, adhesions or a “nerve that needs decompressing”.</p>
+            </div>
+            <div class="caution">
+              <span class="caution__icon" aria-hidden="true">?</span>
+              <p><strong>The clinical question is incremental.</strong> Does adding neurodynamic mobilisation produce a benefit beyond well-delivered conventional physiotherapy?</p>
+            </div>
+          </div>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 50 seconds.</strong> The rationale is a chain, not a leap. First, we select patients who actually show neural mechanosensitivity. Second, both groups receive a solid conventional programme. Third, Group B receives neurodynamic mobilisation on top.</p>
+          <p>That design matters: if we compared neurodynamics with nothing, we would only show that treatment is better than no treatment. The clinically useful question is whether neurodynamics adds something to usual care.</p>
+          <p>I also want to avoid mechanism stories that outrun the evidence. We are not assuming that every patient has compression or adhesions. We are testing a clinical strategy in a defined population.</p>
+        </div>
+      </section>
+
+      <!-- 5 · NEURODYNAMICS -->
+      <section class="slide" id="slide-5" data-title="What is neurodynamic mobilisation?" data-section="02 · Conceptual framework" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>02 · Conceptual framework</p>
+          <h2>Clinical neurodynamics: movement, interfaces and tolerance.</h2>
+        </header>
+        <div class="slide__body">
+          <div class="definition">
+            <span class="definition__label">Working definition</span>
+            <p>Clinical neurodynamics is the assessment and treatment of the mechanical and physiological responses of the nervous system to movement <span class="cite">[1,2]</span>.</p>
+          </div>
+
+          <div class="triad">
+            <article class="triad__item">
+              <span class="triad__kicker">Component 01</span>
+              <h3>Neural tissue</h3>
+              <p>Nerve roots and peripheral nerves slide, elongate and adapt to joint movement. Their health depends on axoplasmic transport and intraneural microcirculation.</p>
+            </article>
+            <article class="triad__item">
+              <span class="triad__kicker">Component 02</span>
+              <h3>Mechanical interface</h3>
+              <p>Intervertebral foramina, facet joints, scalene muscles, fascia and distal tunnels can compress, tether or irritate the nerve.</p>
+            </article>
+            <article class="triad__item">
+              <span class="triad__kicker">Component 03</span>
+              <h3>Innervated tissues</h3>
+              <p>Muscle guarding, altered movement and secondary sensitivity can maintain the problem and shape the treatment response.</p>
+            </article>
+          </div>
+
+          <div class="callout callout--navy">
+            <strong>Used within the full examination.</strong> Neurodynamic tests and techniques inform clinical reasoning; they are not a stand-alone diagnosis and not a stand-alone treatment.
+          </div>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 50 seconds.</strong> Clinical neurodynamics is not simply “stretching a nerve”. It is the assessment and treatment of how the nervous system responds to movement.</p>
+          <p>Butler and Shacklock describe three interacting components. The neural tissue itself must be able to slide and tolerate load. The mechanical interface — the foramen, the scalenes, the fascia, the carpal tunnel — can restrict that movement. And the tissues the nerve supplies can become guarded and sensitive.</p>
+          <p>So a neurodynamic technique is always embedded in a full examination. A test result is a piece of reasoning, not a diagnosis on its own.</p>
+        </div>
+      </section>
+
+      <!-- 6 · SLIDERS VS TENSIONERS -->
+      <section class="slide" id="slide-6" data-title="Sliders vs tensioners" data-section="02 · Conceptual framework" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>02 · Conceptual framework</p>
+          <h2>Sliders and tensioners load the nerve differently.</h2>
+        </header>
+        <div class="slide__body">
+          <div class="technique-grid">
+            <article class="technique technique--slider">
+              <div class="technique__head">
+                <span class="badge badge--teal">Slider</span>
+                <span class="technique__alias">flossing</span>
+              </div>
+              <div class="loadbar" aria-hidden="true">
+                <span class="loadbar__end loadbar__end--plus">+ length</span>
+                <span class="loadbar__nerve"></span>
+                <span class="loadbar__end loadbar__end--minus">− length</span>
+              </div>
+              <p><strong>One end lengthens while the other slackens.</strong> The result is relative neural excursion with a limited net increase in tension.</p>
+              <p class="technique__use">Project strategy: start here · slow, comfortable range</p>
+            </article>
+
+            <article class="technique technique--tensioner">
+              <div class="technique__head">
+                <span class="badge badge--coral">Tensioner</span>
+                <span class="technique__alias">loading</span>
+              </div>
+              <div class="loadbar" aria-hidden="true">
+                <span class="loadbar__end loadbar__end--plus">+ length</span>
+                <span class="loadbar__nerve loadbar__nerve--taut"></span>
+                <span class="loadbar__end loadbar__end--plus">+ length</span>
+              </div>
+              <p><strong>Both ends lengthen at the same time.</strong> This produces a different, higher-load pattern and is not a routine starting point.</p>
+              <p class="technique__use">Only if predefined criteria are met · low irritability</p>
+            </article>
+          </div>
+
+          <div class="strategy-strip">
+            <div class="strategy-strip__label">Progression rule</div>
+            <p>Sliders first. A tensioner is considered only when irritability is low and the symptom response is stable — never automatically at a fixed session.</p>
+            <span class="ph">Progression criteria — supervisor to approve</span>
+          </div>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 50 seconds.</strong> A slider combines movements so that the nerve bed lengthens at one end while it slackens at the other. The nerve slides relative to its bed, but net tension does not rise much. A tensioner lengthens the bed at both ends, so the nerve is loaded more.</p>
+          <p>Biomechanically, these are different techniques. Clinically, that does not prove that one is always better. The project therefore starts with sliders and allows gentle tensioners only when predefined criteria are met.</p>
+          <p>The key phrase is “criteria-based”. There is no automatic progression to tensioners at session eight. The decision is made patient by patient, and the criteria still need supervisor approval.</p>
+        </div>
+      </section>
+
+      <!-- 7 · EVIDENCE -->
+      <section class="slide" id="slide-7" data-title="Evidence snapshot" data-section="03 · Evidence" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>03 · Evidence</p>
+          <h2>What the evidence supports — and what it does not.</h2>
+        </header>
+        <div class="slide__body">
+          <table class="evidence">
+            <thead>
+              <tr><th>Source · design</th><th>Population</th><th>Main finding</th><th>Caution</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Lascurain-Aguirrebeña 2024</strong><span>Systematic review + subgroup meta-analysis</span></td>
+                <td>Nerve-related cervicobrachial pain</td>
+                <td>Neural mobilisation reduced <strong>disability more than neck exercise</strong> in a small pooled sample; most other comparisons were low or very low certainty.</td>
+                <td>Only two small trials for the exercise comparison; heterogeneous protocols and populations.</td>
+              </tr>
+              <tr>
+                <td><strong>Rafiq 2022</strong><span>Randomised controlled trial</span></td>
+                <td>Cervical radiculopathy</td>
+                <td>Neural mobilisation was <strong>more effective than conventional treatment for pain and NDI</strong>; no between-group difference in cervical range of motion.</td>
+                <td>Single centre; short follow-up; protocol differs from ours.</td>
+              </tr>
+              <tr>
+                <td><strong>Kim 2017</strong><span>Blinded randomised trial</span></td>
+                <td>Cervical radiculopathy</td>
+                <td>Neural mobilisation <strong>plus traction</strong> improved pain, NDI, ROM and deep-flexor endurance more than traction alone.</td>
+                <td>Small sample; traction co-intervention; 8-week programme.</td>
+              </tr>
+              <tr>
+                <td><strong>López-Pardo 2024 · Paraskevopoulos 2023</strong><span>Systematic reviews</span></td>
+                <td>Chronic neck disorders with nerve-related symptoms; cervical radiculopathy</td>
+                <td>Consistent <strong>short-term signal</strong> for pain and disability when neural mobilisation is added to routine care.</td>
+                <td>Low certainty; populations and dosage vary widely.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="evidence-foot">
+            <div class="evidence-foot__item"><span class="dot dot--teal"></span><strong>Direct evidence</strong> exists for cervical radiculopathy and nerve-related cervicobrachial pain.</div>
+            <div class="evidence-foot__item"><span class="dot dot--coral"></span><strong>Not established:</strong> superiority in all cervicalgia, optimal dosage, or a universal slider-vs-tensioner rule.</div>
+          </div>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 1 minute 15.</strong> This is a deliberately short evidence snapshot. The strongest recent review, by Lascurain-Aguirrebeña and colleagues in PAIN 2024, found that neural mobilisation reduced disability more than neck exercise in nerve-related cervicobrachial pain — but that comparison rested on only two small trials. Most other comparisons were rated low or very low certainty.</p>
+          <p>Two randomised trials are directly relevant. Rafiq 2022 found better pain and NDI with neural mobilisation than conventional treatment in cervical radiculopathy, but no difference in range of motion. Kim 2017 found benefits when neural mobilisation was added to traction.</p>
+          <p>The honest summary is a short-term signal, not a guaranteed effect. Certainty is low to very low, protocols differ, and we must not generalise radiculopathy findings to every patient with neck pain.</p>
+        </div>
+      </section>
+
+      <!-- 8 · GAP -->
+      <section class="slide" id="slide-8" data-title="Research gap and justification" data-section="03 · Evidence" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>03 · Evidence</p>
+          <h2>The gap: does neurodynamics add value over conventional care?</h2>
+        </header>
+        <div class="slide__body">
+          <div class="gap-grid">
+            <article class="gap-card">
+              <span class="gap-card__label">What is known</span>
+              <h3>A plausible short-term benefit</h3>
+              <ul class="ticks">
+                <li>Neural mobilisation may reduce pain and disability in nerve-related neck and arm pain.</li>
+                <li>Sliders and tensioners have different mechanical profiles.</li>
+                <li>Neurodynamic tests can support a neural examination.</li>
+              </ul>
+            </article>
+            <article class="gap-card gap-card--uncertain">
+              <span class="gap-card__label">What is uncertain</span>
+              <h3>A heterogeneous evidence base</h3>
+              <ul class="ticks ticks--coral">
+                <li>Protocols differ in technique, dose and progression.</li>
+                <li>The added effect over conventional physiotherapy is unclear.</li>
+                <li>Populations are defined inconsistently across trials.</li>
+                <li>Longer-term maintenance is rarely reported.</li>
+              </ul>
+            </article>
+            <article class="gap-card gap-card--focus">
+              <span class="gap-card__label">What this project addresses</span>
+              <h3>A reproducible, locally feasible protocol</h3>
+              <ul class="ticks ticks--navy">
+                <li>A defined population with clinical neural mechanosensitivity.</li>
+                <li>Identical conventional care in both arms.</li>
+                <li>NDI as the primary outcome, with a three-month follow-up.</li>
+                <li>Explicit safety and progression rules.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="callout callout--coral">
+            <strong>Framing to finalise with the supervisors.</strong> The precise gap statement must match the approved population and the final primary outcome.
+            <span class="ph ph--inline">Specific gap — supervisor review</span>
+          </div>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 45 seconds.</strong> The gap is not “nobody has studied neurodynamics”. It has been studied, especially in cervical radiculopathy. The gap is more specific: protocols are heterogeneous, the added value over conventional physiotherapy is uncertain, and follow-up is often short.</p>
+          <p>This project addresses that by keeping conventional care identical in both arms, defining the population carefully, using NDI as the primary outcome, and adding a three-month follow-up.</p>
+          <p>The exact wording of the gap still needs supervisor review, because it has to align with the final population definition and the final primary outcome.</p>
+        </div>
+      </section>
+
+      <!-- 9 · QUESTION -->
+      <section class="slide" id="slide-9" data-title="Research question and objectives" data-section="04 · Research question" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>04 · Research question</p>
+          <h2>A precise question, a small set of objectives, one clear hypothesis.</h2>
+        </header>
+        <div class="slide__body">
+          <div class="question-card">
+            <span class="question-card__label">Research question · working version</span>
+            <p>In adults with <span class="ph ph--inline">final population definition</span>, does adding neurodynamic mobilisation to conventional physiotherapy produce a greater improvement in <strong>disability (NDI)</strong> than conventional physiotherapy alone after ten sessions — and is that improvement maintained at three months?</p>
+          </div>
+
+          <div class="objective-grid">
+            <div class="objective">
+              <span class="objective__tag">Primary objective</span>
+              <p>Compare NDI between groups after ten sessions.</p>
+            </div>
+            <div class="objective">
+              <span class="objective__tag">Secondary objectives</span>
+              <p>Pain intensity, cervical range of motion, neurodynamic findings, adherence and adverse events.</p>
+            </div>
+            <div class="objective">
+              <span class="objective__tag">Follow-up objective</span>
+              <p>Describe maintenance of change three months after the intervention.</p>
+            </div>
+          </div>
+
+          <div class="hypothesis">
+            <div class="hypothesis__col">
+              <span class="hypothesis__label">H1</span>
+              <p>Group B shows a greater improvement in NDI than Group A.</p>
+            </div>
+            <div class="hypothesis__divider" aria-hidden="true"></div>
+            <div class="hypothesis__col">
+              <span class="hypothesis__label">H0</span>
+              <p>There is no difference in NDI change between groups.</p>
+            </div>
+            <p class="hypothesis__note">A hypothesis to test — not a result, and not a promise that neurodynamics is superior.</p>
+          </div>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 55 seconds.</strong> The question is intentionally narrow. In a defined population, does adding neurodynamic mobilisation to conventional physiotherapy improve disability more than conventional physiotherapy alone after ten sessions, and is that change maintained at three months?</p>
+          <p>NDI is the primary outcome. Pain, range of motion, neurodynamic findings, adherence and adverse events are secondary. The follow-up objective is descriptive: do the changes persist?</p>
+          <p>The hypothesis is that Group B will do better. But it is only a hypothesis. The study is designed to test it, not to confirm it.</p>
+        </div>
+      </section>
+
+      <!-- 10 · DESIGN -->
+      <section class="slide" id="slide-10" data-title="Study design" data-section="05 · Methods" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>05 · Methods</p>
+          <h2>Two parallel groups, one shared assessment schedule.</h2>
+        </header>
+        <div class="slide__body split split--62">
+          <div class="flow">
+            <div class="flow__step"><span class="flow__num">1</span><div><strong>Screening and eligibility</strong><p>Clinical examination, red-flag screen, confirmation of neural mechanosensitivity.</p></div></div>
+            <div class="flow__step"><span class="flow__num">2</span><div><strong>Informed consent</strong><p>Participant information, questions, voluntary participation.</p></div></div>
+            <div class="flow__step"><span class="flow__num">3</span><div><strong>Baseline assessment · T0</strong><p>NDI, pain, cervical ROM, neurodynamic tests, safety data.</p></div></div>
+            <div class="flow__step"><span class="flow__num">4</span><div><strong>Allocation</strong><p>Group A or Group B. <span class="ph ph--tiny">Method to confirm</span></p></div></div>
+            <div class="flow__step flow__step--arms"><span class="flow__num">5</span><div><strong>Ten sessions</strong><p>Group A: conventional physiotherapy. Group B: same programme + neurodynamic mobilisation.</p></div></div>
+            <div class="flow__step"><span class="flow__num">6</span><div><strong>Post-treatment assessment · T1</strong><p>After session 10, same outcome set.</p></div></div>
+            <div class="flow__step"><span class="flow__num">7</span><div><strong>Follow-up · T2</strong><p>Three months after the intervention.</p></div></div>
+          </div>
+
+          <aside class="side-panel">
+            <h3>Still to confirm</h3>
+            <dl class="confirm-list">
+              <div><dt>Study site</dt><dd><span class="ph ph--tiny">Clinical site</span></dd></div>
+              <div><dt>Recruitment period</dt><dd><span class="ph ph--tiny">Dates</span></dd></div>
+              <div><dt>Allocation method</dt><dd><span class="ph ph--tiny">Method</span></dd></div>
+              <div><dt>Assessor blinding</dt><dd><span class="ph ph--tiny">Feasibility / plan</span></dd></div>
+            </dl>
+            <p class="side-panel__note"><strong>Terminology.</strong> “Randomised controlled trial” will be used only if random sequence generation and allocation concealment are approved and implemented.</p>
+          </aside>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 50 seconds.</strong> The design is a two-arm, parallel-group study. Patients are screened, consented and assessed at baseline. They are then allocated to Group A or Group B and receive ten sessions. T1 is immediately after the tenth session; T2 is three months later.</p>
+          <p>The flow looks simple, but several operational details are still open: the site, the recruitment period, the allocation method and whether a blinded assessor is feasible.</p>
+          <p>I am deliberately avoiding the label “randomised controlled trial” for now. We will use it only if genuine randomisation and allocation concealment are approved and actually implemented.</p>
+        </div>
+      </section>
+
+      <!-- 11 · PARTICIPANTS -->
+      <section class="slide" id="slide-11" data-title="Participants and eligibility" data-section="05 · Methods" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>05 · Methods</p>
+          <h2>Who will be included — and who must be referred.</h2>
+        </header>
+        <div class="slide__body">
+          <div class="eligibility">
+            <article class="eligibility__col eligibility__col--in">
+              <h3><span class="dot dot--teal"></span>Inclusion · working draft</h3>
+              <ul>
+                <li>Adults with cervicobrachial pain of neural origin in a C5–T1 distribution.</li>
+                <li>Clinical evidence of neural mechanosensitivity on examination.</li>
+                <li>Able to understand the information and give consent.</li>
+                <li>Available for ten sessions and a three-month follow-up.</li>
+              </ul>
+              <div class="chip-row">
+                <span class="ph ph--tiny">Age range</span>
+                <span class="ph ph--tiny">Symptom duration</span>
+                <span class="ph ph--tiny">Pain threshold</span>
+                <span class="ph ph--tiny">How mechanosensitivity is established</span>
+              </div>
+            </article>
+
+            <article class="eligibility__col eligibility__col--out">
+              <h3><span class="dot dot--coral"></span>Exclusion and referral</h3>
+              <ul>
+                <li>Signs of myelopathy or progressive neurological deficit.</li>
+                <li>Red flags requiring medical assessment: trauma, infection, tumour, unexplained weight loss.</li>
+                <li>Recent cervical surgery or unstable cervical spine.</li>
+                <li>Contraindication to the planned examination or intervention.</li>
+              </ul>
+              <p class="eligibility__note">Final inclusion and exclusion lists require supervisor and ethics approval.</p>
+            </article>
+          </div>
+
+          <div class="safety-strip">
+            <span class="safety-strip__icon" aria-hidden="true">!</span>
+            <p><strong>Safety screen before every technique.</strong> Myelopathic signs · progressive deficit · suspected serious pathology · vascular or structural red flags · contraindications.</p>
+            <span class="ph ph--inline">Referral pathway — to approve</span>
+          </div>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 50 seconds.</strong> The inclusion criteria are still a working draft. The core idea is adults with cervicobrachial pain of neural origin and clinical evidence of mechanosensitivity, who can attend ten sessions and a follow-up.</p>
+          <p>The exclusion list is more important than it looks. Myelopathy, a progressive deficit and red flags require medical assessment, not a trial of mobilisation. Recent surgery, an unstable spine or another contraindication also take the patient outside this protocol.</p>
+          <p>The age range, duration threshold, pain threshold and the exact way we establish mechanosensitivity all need approval. So does the referral pathway.</p>
+        </div>
+      </section>
+
+      <!-- 12 · SAMPLE SIZE -->
+      <section class="slide" id="slide-12" data-title="Sample size and allocation" data-section="05 · Methods" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>05 · Methods</p>
+          <h2>Sample size and allocation are decisions, not guesses.</h2>
+        </header>
+        <div class="slide__body split split--45">
+          <div class="n-card">
+            <span class="n-card__label">Target sample size</span>
+            <p class="n-card__value">N = <span>[TO BE CALCULATED]</span></p>
+            <p class="n-card__note">No number is shown here. An arbitrary sample size would misrepresent the protocol and the precision of the planned estimate.</p>
+          </div>
+
+          <div class="stack stack--tight">
+            <div class="panel">
+              <h3>Calculation inputs</h3>
+              <div class="chip-grid">
+                <span class="ph">Expected NDI difference</span>
+                <span class="ph">Standard deviation</span>
+                <span class="ph">Alpha</span>
+                <span class="ph">Power</span>
+                <span class="ph">Expected attrition</span>
+                <span class="ph">Allocation ratio</span>
+              </div>
+              <p class="panel__note">A provisional range appears in early drafts. It is indicative only and must not be presented as the final sample size.</p>
+            </div>
+            <div class="panel panel--accent">
+              <h3>Allocation and concealment</h3>
+              <dl class="confirm-list confirm-list--tight">
+                <div><dt>Sequence generation</dt><dd><span class="ph ph--tiny">To confirm</span></dd></div>
+                <div><dt>Concealment</dt><dd><span class="ph ph--tiny">To confirm</span></dd></div>
+                <div><dt>Who recruits / allocates</dt><dd><span class="ph ph--tiny">To confirm</span></dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 35 seconds.</strong> I have deliberately left the sample size blank. It depends on the expected NDI difference, the standard deviation, alpha, power and the attrition we allow. Those assumptions need to be agreed with the supervisors and, ideally, a statistician.</p>
+          <p>Early drafts mention a pragmatic range, but that is not an approved sample size. Putting a number on the slide now would create a false impression of precision.</p>
+          <p>The same applies to allocation: sequence generation, concealment and the roles of the people recruiting and allocating are all still to be confirmed.</p>
+        </div>
+      </section>
+
+      <!-- 13 · GROUP A -->
+      <section class="slide" id="slide-13" data-title="Protocol: Group A" data-section="06 · Intervention" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>06 · Intervention</p>
+          <h2>Group A — conventional physiotherapy alone.</h2>
+        </header>
+        <div class="slide__body">
+          <div class="protocol-head">
+            <div class="protocol-head__badge">Group A</div>
+            <p><strong>Same number of sessions, same contact time, no neurodynamic gliding or tensioning.</strong> Components shown are the working draft from the project notes.</p>
+            <span class="ph ph--inline">Components and dosage — to approve</span>
+          </div>
+
+          <div class="protocol-grid">
+            <article class="protocol-item"><span class="protocol-item__num">01</span><h3>Education</h3><p>Pain neuroscience, posture, activity pacing, aggravating and easing factors.</p><span class="ph ph--tiny">Content · duration</span></article>
+            <article class="protocol-item"><span class="protocol-item__num">02</span><h3>Cervical mobility</h3><p>Gentle active range of motion in all planes, progressing with tolerance.</p><span class="ph ph--tiny">Exercises · dosage</span></article>
+            <article class="protocol-item"><span class="protocol-item__num">03</span><h3>Strengthening</h3><p>Cervical and scapulothoracic isometrics, deep neck flexors, scapular control.</p><span class="ph ph--tiny">Exercises · dosage</span></article>
+            <article class="protocol-item"><span class="protocol-item__num">04</span><h3>Functional and postural work</h3><p>Task-specific training, thoracic mobility, endurance in sitting and standing.</p><span class="ph ph--tiny">Details</span></article>
+            <article class="protocol-item"><span class="protocol-item__num">05</span><h3>Home programme</h3><p>Two simple exercises, reviewed at each session, with clear safety advice.</p><span class="ph ph--tiny">Content · frequency</span></article>
+            <article class="protocol-item protocol-item--dose"><span class="protocol-item__num">06</span><h3>Dose and progression</h3><p>Ten sessions over five weeks; progression based on symptom response, not a fixed calendar.</p><span class="ph ph--tiny">Frequency · duration · sets · reps</span></article>
+          </div>
+
+          <div class="protocol-foot">
+            <span><strong>Both groups:</strong> identical conventional programme and contact time.</span>
+            <span class="ph ph--tiny">Session frequency and duration</span>
+          </div>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 45 seconds.</strong> Group A receives the conventional programme only. The components are education, cervical mobility, cervical and scapular strengthening, functional and postural work, and a home programme.</p>
+          <p>The important design point is that Group A is not a “do nothing” control. They receive the same number of sessions and the same contact time as Group B. The difference between the arms is the neurodynamic add-on, not the amount of attention.</p>
+          <p>The specific exercises, sets, repetitions and progression rules are still a draft. They need supervisor approval before recruitment.</p>
+        </div>
+      </section>
+
+      <!-- 14 · GROUP B -->
+      <section class="slide" id="slide-14" data-title="Protocol: Group B" data-section="06 · Intervention" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>06 · Intervention</p>
+          <h2>Group B — the same programme, plus neurodynamic mobilisation.</h2>
+        </header>
+        <div class="slide__body split split--45">
+          <div class="stack stack--tight">
+            <div class="panel panel--same">
+              <span class="panel__tag">Identical to Group A</span>
+              <h3>Conventional programme</h3>
+              <p>Education, cervical mobility, strengthening, functional work and home exercises — same content, same dose, same contact time.</p>
+            </div>
+            <div class="panel panel--add">
+              <span class="panel__tag panel__tag--coral">Add-on · 10–15 min</span>
+              <h3>Neurodynamic mobilisation</h3>
+              <p>Within the same session, after the conventional programme, according to irritability and symptom response.</p>
+              <span class="ph ph--tiny">Exact duration — to confirm</span>
+            </div>
+          </div>
+
+          <div class="stack stack--tight">
+            <div class="panel">
+              <h3>Technique sequence</h3>
+              <ol class="sequence">
+                <li><strong>Interface first</strong><span>Cervical lateral glide grades I–II; gentle traction if appropriate.</span></li>
+                <li><strong>Sliders</strong><span>Distal joints before the neck; slow, comfortable excursion.</span></li>
+                <li><strong>Tensioners only if criteria are met</strong><span>Low irritability, stable symptom response, no peripheralisation.</span></li>
+              </ol>
+            </div>
+            <div class="panel panel--warn">
+              <h3>Pathway and dose</h3>
+              <p><strong>Nerve pathway:</strong> <span class="ph ph--tiny">median / radial / ulnar — clinical justification</span></p>
+              <p><strong>Dose:</strong> <span class="ph ph--tiny">sets · reps · holds · rhythm</span></p>
+              <p class="panel__note">The target nerve is selected from the examination, not from the diagnosis alone.</p>
+            </div>
+          </div>
+        </div>
+        <div class="safety-strip safety-strip--compact">
+          <span class="safety-strip__icon" aria-hidden="true">!</span>
+          <p><strong>Draft stop rules:</strong> symptoms ≤ 3/10 during the session · return to baseline within 5–10 min · stop if peripheralisation, new deficit, or pain lasting &gt; 24 h.</p>
+          <span class="ph ph--tiny">Safety rules — to approve</span>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 55 seconds.</strong> Group B receives exactly the same conventional programme, plus neurodynamic mobilisation within the same session. That is what makes the comparison fair.</p>
+          <p>The sequence starts with the interface: a gentle cervical lateral glide or traction if appropriate. Then sliders, starting distally before involving the neck. Tensioners are considered only if the criteria are met.</p>
+          <p>The nerve pathway is chosen from the examination — median, radial or ulnar — not from the diagnosis alone. The exact dose and the stop rules are draft values and need approval. The safety rules are non-negotiable in principle: no escalating symptoms, no new deficit, no lasting flare-up.</p>
+        </div>
+      </section>
+
+      <!-- 15 · TEN SESSIONS -->
+      <section class="slide" id="slide-15" data-title="Ten-session overview" data-section="06 · Intervention" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>06 · Intervention</p>
+          <h2>Ten sessions, criteria-based progression — not an automatic ladder.</h2>
+        </header>
+        <div class="slide__body">
+          <div class="session-board">
+            <div class="phase phase--1"><span>Phase 1 · interface and sliders</span></div>
+            <div class="phase phase--2"><span>Phase 2 · territory-specific sliders</span></div>
+            <div class="phase phase--3"><span>Phase 3 · controlled load and integration</span></div>
+            <div class="session-row">
+              <div class="session"><span>S1</span></div>
+              <div class="session"><span>S2</span></div>
+              <div class="session"><span>S3</span></div>
+              <div class="session"><span>S4</span></div>
+              <div class="session"><span>S5</span></div>
+              <div class="session"><span>S6</span></div>
+              <div class="session"><span>S7</span></div>
+              <div class="session"><span>S8</span></div>
+              <div class="session"><span>S9</span></div>
+              <div class="session session--end"><span>S10</span></div>
+            </div>
+            <div class="session-notes">
+              <div><strong>S1–S3</strong><p>Interface work first; sliders for the symptomatic territory, distal first. Symptoms ≤ 3/10.</p></div>
+              <div><strong>S4–S7</strong><p>Continue territory-specific sliders; foraminal opening, then closing as tolerated.</p></div>
+              <div><strong>S8–S10</strong><p>Gentle tensioners only if criteria are met; functional integration; self-mobilisation; reassessment at S10.</p></div>
+            </div>
+          </div>
+
+          <div class="session-meta">
+            <span><strong>Both groups:</strong> 10 sessions · 2×/week · 45 min · 5 weeks <em>(draft — to confirm)</em></span>
+            <span><strong>Mid-course review:</strong> <span class="ph ph--tiny">when · criteria</span></span>
+            <span><strong>Adverse events:</strong> documented throughout</span>
+          </div>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 50 seconds.</strong> This is the ten-session overview. Both groups receive ten sessions over five weeks, twice a week, for about 45 minutes. Those parameters are draft values and still need confirmation.</p>
+          <p>The phases are a clinical guide, not a schedule. Sessions 1 to 3 focus on the interface and sliders. Sessions 4 to 7 select the symptomatic territory and progress from opening to closing positions as tolerance allows. Sessions 8 to 10 may include gentle tensioners, but only if the criteria are met.</p>
+          <p>There is no automatic tensioner at session 8. The clinician decides, documents the reason, and reviews the response. Adverse events are recorded throughout.</p>
+        </div>
+      </section>
+
+      <!-- 16 · OUTCOMES -->
+      <section class="slide" id="slide-16" data-title="Outcomes and assessment schedule" data-section="07 · Measurement" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>07 · Measurement</p>
+          <h2>One primary outcome, a focused secondary set, three assessment points.</h2>
+        </header>
+        <div class="slide__body">
+          <table class="outcomes">
+            <thead>
+              <tr><th>Outcome</th><th>Instrument / method</th><th>T0</th><th>T1</th><th>T2</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+              <tr class="outcomes__primary">
+                <td><strong>Disability</strong><span>Primary outcome</span></td>
+                <td>Neck Disability Index (NDI) — French version to confirm</td>
+                <td>●</td><td>●</td><td>●</td>
+                <td><span class="ph ph--tiny">Version · permission</span></td>
+              </tr>
+              <tr>
+                <td><strong>Pain intensity</strong><span>Secondary</span></td>
+                <td>VAS or NRS — to be confirmed</td>
+                <td>●</td><td>●</td><td>●</td>
+                <td><span class="ph ph--tiny">VAS or NRS</span></td>
+              </tr>
+              <tr>
+                <td><strong>Cervical ROM</strong><span>Secondary</span></td>
+                <td>Inclinometry or goniometry — standardised procedure</td>
+                <td>●</td><td>●</td><td>●</td>
+                <td><span class="ph ph--tiny">Instrument · method</span></td>
+              </tr>
+              <tr>
+                <td><strong>Neurodynamic findings</strong><span>Secondary</span></td>
+                <td>ULNT selected by territory; standardised and documented</td>
+                <td>●</td><td>●</td><td>●</td>
+                <td><span class="ph ph--tiny">Tests · standardisation</span></td>
+              </tr>
+              <tr>
+                <td><strong>Safety and adherence</strong><span>Secondary</span></td>
+                <td>Attendance, home programme, adverse events</td>
+                <td>—</td><td>●</td><td>●</td>
+                <td>Documented throughout</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="outcomes-foot">
+            <div class="timeline-key">
+              <span><strong>T0</strong> baseline</span>
+              <span><strong>T1</strong> after ten sessions</span>
+              <span><strong>T2</strong> three months after intervention</span>
+            </div>
+            <p class="outcomes-foot__note"><strong>Decision to document:</strong> the supervision form currently lists radicular pain as the primary outcome. This deck uses NDI, per the current project decision. The discrepancy must be resolved with the supervisors before the protocol is frozen.</p>
+          </div>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 45 seconds.</strong> NDI is the primary outcome, measured at baseline, after ten sessions and at three months. Pain, cervical range of motion, neurodynamic findings, adherence and adverse events are secondary.</p>
+          <p>Using the same schedule in both groups is essential. The assessor should be blinded if that is feasible, and the NDI version, language and permission requirements must be confirmed.</p>
+          <p>I want to flag a real discrepancy. The supervision form lists radicular pain as the primary outcome, while the current project decision is NDI. That is not a detail to hide. It needs an explicit decision and a documented rationale before the protocol is frozen.</p>
+        </div>
+      </section>
+
+      <!-- 17 · STATS / ETHICS -->
+      <section class="slide" id="slide-17" data-title="Statistical plan, ethics and safety" data-section="08 · Governance" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>08 · Governance</p>
+          <h2>Analysis, ethics and safety must be fixed before recruitment.</h2>
+        </header>
+        <div class="slide__body governance">
+          <article class="gov-card">
+            <span class="gov-card__num">01</span>
+            <h3>Statistical plan</h3>
+            <ul>
+              <li>Primary model: <span class="ph ph--tiny">ANCOVA of T1 NDI adjusted for T0 — to confirm</span></li>
+              <li>Effect estimate with 95% confidence interval.</li>
+              <li>Missing data: <span class="ph ph--tiny">strategy to confirm</span></li>
+              <li>Analysis population: <span class="ph ph--tiny">intention-to-treat / other — to approve</span></li>
+              <li>Software: <span class="ph ph--tiny">name and version</span></li>
+            </ul>
+          </article>
+
+          <article class="gov-card">
+            <span class="gov-card__num">02</span>
+            <h3>Ethics and data protection</h3>
+            <ul>
+              <li>Approval body and reference: <span class="ph ph--tiny">pending — insert only when granted</span></li>
+              <li>Participant information and informed consent: <span class="ph ph--tiny">process to confirm</span></li>
+              <li>Confidentiality, pseudonymisation and secure storage: <span class="ph ph--tiny">approved plan</span></li>
+              <li>Data retention and deletion: <span class="ph ph--tiny">to define</span></li>
+              <li>Adverse-event reporting: <span class="ph ph--tiny">procedure to approve</span></li>
+            </ul>
+          </article>
+
+          <article class="gov-card gov-card--safety">
+            <span class="gov-card__num">03</span>
+            <h3>Clinical safety</h3>
+            <ul>
+              <li>Red-flag screen before inclusion and before each technique.</li>
+              <li>Stop rules for peripheralisation, new deficit or lasting flare-up.</li>
+              <li>Medical referral pathway for suspected serious pathology.</li>
+              <li>Therapist training and intervention-fidelity checklist.</li>
+              <li>Documented reason for every progression or regression.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="callout callout--coral callout--tight">
+          <strong>No approval is implied.</strong> This slide shows the plan and the gaps. Ethics approval, consent procedures and data-protection arrangements will be reported only when documented.
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 40 seconds.</strong> Before recruitment, three things must be fixed. First, the statistical plan: the primary model, the effect estimate, the missing-data strategy, the analysis population and the software. A baseline-adjusted ANCOVA is a sensible candidate, but it needs statistical review.</p>
+          <p>Second, ethics and data protection: approval, consent, confidentiality, storage, retention and adverse-event reporting. I am not implying that any approval has been granted. The slide marks these as pending.</p>
+          <p>Third, clinical safety: red-flag screening, stop rules, a referral pathway, therapist training and a fidelity checklist. These are part of the intervention, not paperwork around it.</p>
+        </div>
+      </section>
+
+      <!-- 18 · TIMELINE / CLOSING -->
+      <section class="slide" id="slide-18" data-title="Timeline, limitations and closing" data-section="09 · Closing" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>09 · Closing</p>
+          <h2>Timeline, limitations and the question I want to leave with you.</h2>
+        </header>
+        <div class="slide__body split split--52">
+          <div class="timeline">
+            <div class="timeline__item"><span class="timeline__dot"></span><div><strong>Literature review</strong><span class="ph ph--tiny">dates · status</span></div></div>
+            <div class="timeline__item"><span class="timeline__dot"></span><div><strong>Protocol finalisation</strong><span class="ph ph--tiny">dates · status</span></div></div>
+            <div class="timeline__item"><span class="timeline__dot timeline__dot--coral"></span><div><strong>Ethics approval</strong><span class="ph ph--tiny">status</span></div></div>
+            <div class="timeline__item"><span class="timeline__dot"></span><div><strong>Recruitment</strong><span class="ph ph--tiny">dates</span></div></div>
+            <div class="timeline__item"><span class="timeline__dot"></span><div><strong>Intervention · ten sessions</strong><span class="ph ph--tiny">dates</span></div></div>
+            <div class="timeline__item"><span class="timeline__dot"></span><div><strong>Three-month follow-up</strong><span class="ph ph--tiny">dates</span></div></div>
+            <div class="timeline__item"><span class="timeline__dot"></span><div><strong>Analysis and writing</strong><span class="ph ph--tiny">dates</span></div></div>
+          </div>
+
+          <div class="limits">
+            <h3>Limitations to acknowledge now</h3>
+            <ul>
+              <li>Sample size and recruitment feasibility.</li>
+              <li>Blinding is limited in a manual-therapy intervention.</li>
+              <li>Clinical heterogeneity within the population.</li>
+              <li>Treatment fidelity and adherence.</li>
+              <li>Loss to follow-up at three months.</li>
+            </ul>
+            <p class="limits__note">Acknowledging these early strengthens the protocol; it does not weaken the project.</p>
+          </div>
+        </div>
+
+        <div class="closing">
+          <p class="closing__kicker">Take-home message · to finalise with supervisors</p>
+          <p class="closing__text">If neurodynamic mobilisation adds value, it should be visible in <strong>disability</strong> — not only in pain — and it should last beyond the last session.</p>
+          <p class="closing__thanks">Thank you for your attention · Questions</p>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft protocol · not yet approved</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Timing: 50 seconds.</strong> The timeline is still a framework. The literature review is well advanced, but protocol finalisation, ethics approval, recruitment, intervention, follow-up and analysis all need dates and status updates.</p>
+          <p>I have listed the limitations up front: sample size and recruitment, limited blinding, clinical heterogeneity, fidelity and loss to follow-up. These are real, and they are easier to manage if we design for them now.</p>
+          <p>My take-home message is this: if neurodynamic mobilisation adds value, it should show up in disability, not only in pain, and it should last beyond the last session. Thank you. I am happy to take your questions.</p>
+        </div>
+      </section>
+
+      <!-- 19 · CHECKLIST -->
+      <section class="slide slide--appendix" id="slide-19" data-title="Information to confirm" data-section="Appendix · Checklist" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Appendix · Checklist</p>
+          <h2>Information to confirm before the defence and before recruitment.</h2>
+        </header>
+        <div class="slide__body">
+          <div class="check-grid">
+            <article class="check-group">
+              <h3>Academic</h3>
+              <label class="check"><input type="checkbox" data-key="title"><span>Official title approved</span></label>
+              <label class="check"><input type="checkbox" data-key="year"><span>Academic year and programme name</span></label>
+              <label class="check"><input type="checkbox" data-key="logo"><span>Logo, template and branding rules</span></label>
+              <label class="check"><input type="checkbox" data-key="date"><span>Defence date, duration and format</span></label>
+            </article>
+            <article class="check-group">
+              <h3>Population</h3>
+              <label class="check"><input type="checkbox" data-key="definition"><span>Exact diagnostic definition</span></label>
+              <label class="check"><input type="checkbox" data-key="criteria"><span>Age, duration and pain thresholds</span></label>
+              <label class="check"><input type="checkbox" data-key="mechano"><span>How mechanosensitivity is established</span></label>
+              <label class="check"><input type="checkbox" data-key="referral"><span>Setting and referral pathway</span></label>
+            </article>
+            <article class="check-group">
+              <h3>Design and sample</h3>
+              <label class="check"><input type="checkbox" data-key="random"><span>Randomisation feasibility and method</span></label>
+              <label class="check"><input type="checkbox" data-key="roles"><span>Recruit, allocate, treat, assess</span></label>
+              <label class="check"><input type="checkbox" data-key="sample"><span>Sample size and assumptions</span></label>
+              <label class="check"><input type="checkbox" data-key="site"><span>Site and study dates</span></label>
+            </article>
+            <article class="check-group">
+              <h3>Conventional protocol</h3>
+              <label class="check"><input type="checkbox" data-key="components"><span>Components and session structure</span></label>
+              <label class="check"><input type="checkbox" data-key="dose"><span>Frequency, duration and dosage</span></label>
+              <label class="check"><input type="checkbox" data-key="home"><span>Home programme and progression</span></label>
+              <label class="check"><input type="checkbox" data-key="fidelity"><span>Fidelity checklist</span></label>
+            </article>
+            <article class="check-group">
+              <h3>Neurodynamic protocol</h3>
+              <label class="check"><input type="checkbox" data-key="pathway"><span>Nerve pathway and justification</span></label>
+              <label class="check"><input type="checkbox" data-key="slider"><span>Slider sequence and position</span></label>
+              <label class="check"><input type="checkbox" data-key="tensioner"><span>Tensioner criteria and sequence</span></label>
+              <label class="check"><input type="checkbox" data-key="stop"><span>Stop, regress and adverse-event rules</span></label>
+            </article>
+            <article class="check-group">
+              <h3>Outcomes and statistics</h3>
+              <label class="check"><input type="checkbox" data-key="ndi"><span>NDI version and scoring</span></label>
+              <label class="check"><input type="checkbox" data-key="pain"><span>VAS or NRS decision</span></label>
+              <label class="check"><input type="checkbox" data-key="model"><span>Primary model and missing data</span></label>
+              <label class="check"><input type="checkbox" data-key="itt"><span>Analysis population and software</span></label>
+            </article>
+            <article class="check-group">
+              <h3>Ethics</h3>
+              <label class="check"><input type="checkbox" data-key="approval"><span>Approval body and reference</span></label>
+              <label class="check"><input type="checkbox" data-key="consent"><span>Information sheet and consent</span></label>
+              <label class="check"><input type="checkbox" data-key="storage"><span>Confidentiality and storage</span></label>
+              <label class="check"><input type="checkbox" data-key="ae"><span>Adverse-event procedure</span></label>
+            </article>
+            <article class="check-group">
+              <h3>References</h3>
+              <label class="check"><input type="checkbox" data-key="verify"><span>Verify every citation and DOI</span></label>
+              <label class="check"><input type="checkbox" data-key="renumber"><span>Renumber in Vancouver order</span></label>
+              <label class="check"><input type="checkbox" data-key="match"><span>Match evidence to population</span></label>
+              <label class="check"><input type="checkbox" data-key="language"><span>Check language and style rules</span></label>
+            </article>
+          </div>
+          <p class="check-foot">Full checklist with detail: <code>INFORMATION_TO_COLLECT.md</code> · Your ticks are saved in this browser.</p>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Appendix · not part of the oral presentation</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>Appendix — not presented orally.</strong> This checklist is here so nothing is lost between now and the defence. The full version, with the rationale for each item, is in INFORMATION_TO_COLLECT.md.</p>
+          <p>Two items deserve priority: the exact population definition and the primary outcome. The population determines who can be recruited; the primary outcome determines the sample-size calculation and the analysis plan.</p>
+          <p>The checkboxes are saved in this browser, so you can use this slide as a working to-do list during supervision meetings.</p>
+        </div>
+      </section>
+
+      <!-- 20 · REFERENCES -->
+      <section class="slide slide--references" id="slide-20" data-title="References" data-section="References" aria-hidden="true">
+        <header class="slide__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>References</p>
+          <h2>Key sources used in this deck.</h2>
+        </header>
+        <div class="slide__body">
+          <div class="refs">
+            <ol>
+              <li>Shacklock M. Neurodynamics. <em>Physiotherapy</em>. 1995;81(1):9–16. doi:10.1016/S0031-9406(05)67024-1.</li>
+              <li>Nee RJ, Butler DS. Structure and biomechanics of peripheral nerves: nerve responses to physical stresses and implications for physical therapist practice. <em>Phys Ther</em>. 2006;86(2):221–234. doi:10.2522/ptj.20050066.</li>
+              <li>Butler DS. <em>The Sensitive Nervous System</em>. Adelaide: NOI Press; 2000.</li>
+              <li>Shacklock M. <em>Clinical Neurodynamics: A New System of Musculoskeletal Treatment</em>. Edinburgh: Elsevier Butterworth Heinemann; 2005.</li>
+              <li>Lascurain-Aguirrebeña I, Dominguez L, Villanueva-Ruiz I, et al. Effectiveness of neural mobilisation for the treatment of nerve-related cervicobrachial pain: a systematic review with subgroup meta-analysis. <em>Pain</em>. 2024;165(3):537–549. doi:10.1097/j.pain.0000000000003071.</li>
+              <li>Rafiq S, Zafar H, Gillani SA, et al. Comparison of neural mobilization and conservative treatment on pain, range of motion, and disability in cervical radiculopathy: a randomized controlled trial. <em>PLoS One</em>. 2022;17(12):e0278177.</li>
+            </ol>
+            <ol start="7">
+              <li>Kim D-G, Chung SH, Jung HB. The effects of neural mobilization on cervical radiculopathy patients' pain, disability, ROM, and deep flexor endurance. <em>J Back Musculoskelet Rehabil</em>. 2017;30(5):951–959. doi:10.3233/BMR-140191.</li>
+              <li>López-Pardo MJ, Calvache-Mateo A, Martín-Núñez J, et al. Routine physical therapy with and without neural mobilization in chronic musculoskeletal neck disorders with nerve-related symptoms: systematic review and meta-analysis. <em>Healthcare</em>. 2024;12(12):1225.</li>
+              <li>Paraskevopoulos E, et al. The effectiveness of neuromobilization in patients with cervical radiculopathy: a systematic review with meta-analysis. <em>J Sport Rehabil</em>. 2023;32(3):325–334.</li>
+              <li>Albert-Lucena D, Navarro-Santana MJ, Díaz-Arribas MJ, et al. Diagnostic accuracy of neurodynamic tests in upper-limb entrapment neuropathies: a systematic review and meta-analysis. <em>Musculoskelet Sci Pract</em>. 2025;77:103317.</li>
+              <li>Vernon H, Mior S. The Neck Disability Index: a study of reliability and validity. <em>J Manipulative Physiol Ther</em>. 1991;14(7):409–415.</li>
+              <li>El-Allawy A, Hecht N, Luedtke K, et al. Clinical practice guideline: nonspecific neck pain. <em>Dtsch Arztebl Int</em>. 2025. doi:10.3238/arztebl.m2025.0119.</li>
+            </ol>
+          </div>
+          <p class="refs-note"><strong>Draft list.</strong> Verify every citation, author list, year, volume, pages and DOI against the final Vancouver bibliography in <code>PFE_Neurodynamique/05_Bibliographie</code>. The supervision form's recommended sources and the final reference numbering must be checked before submission.</p>
+        </div>
+        <footer class="slide__foot"><span class="slide__brand">Tayssir Ghidhaoui · UPSAT Sousse</span><span class="slide__status">Draft references · verify before submission</span><span class="slide__num"></span></footer>
+        <div class="slide-notes" hidden>
+          <p><strong>References — not presented orally.</strong> These are the key sources behind the deck. The full bibliography, organised by chapter, is in the PFE repository.</p>
+          <p>Before submission, each reference needs to be checked against the final Vancouver list: authors, year, volume, pages and DOI. The in-text numbering in this deck is provisional.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <div class="hud" role="group" aria-label="Slide navigation">
+    <button class="hud__btn" id="btnPrev" type="button" aria-label="Previous slide">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <div class="hud__status">
+      <span class="hud__section" id="hudSection">Opening</span>
+      <span class="hud__count" id="hudCount" aria-live="polite">01 / 20</span>
+    </div>
+    <button class="hud__btn" id="btnNext" type="button" aria-label="Next slide">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="overlayTitle" aria-hidden="true">
+    <div class="overlay__panel">
+      <div class="overlay__head">
+        <div>
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__dot"></span>Navigation</p>
+          <h2 id="overlayTitle">Slide overview</h2>
+        </div>
+        <button class="overlay__close" id="btnCloseOverview" type="button" aria-label="Close overview">×</button>
+      </div>
+      <div class="overview-grid" id="overviewGrid"></div>
+      <div class="overlay__legend">
+        <span><i class="legend-dot legend-dot--teal"></i>Confirmed project decision</span>
+        <span><i class="legend-dot legend-dot--coral"></i>Placeholder — to confirm</span>
+        <span class="overlay__hint"><kbd>←</kbd><kbd>→</kbd> navigate · <kbd>O</kbd> overview · <kbd>N</kbd> notes · <kbd>F</kbd> fullscreen · <kbd>P</kbd> print</span>
+      </div>
+    </div>
+  </div>
+
+  <aside class="notes-drawer" id="notesDrawer" aria-labelledby="notesTitle" aria-hidden="true" inert>
+    <div class="notes-drawer__head">
+      <div>
+        <span class="notes-drawer__kicker">Speaker notes</span>
+        <h2 id="notesTitle">Title</h2>
+      </div>
+      <button class="overlay__close" id="btnCloseNotes" type="button" aria-label="Close speaker notes">×</button>
+    </div>
+    <div class="notes-drawer__body" id="notesBody"></div>
+    <div class="notes-drawer__foot">N toggles notes · notes are also in <code>speaker-notes.md</code></div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

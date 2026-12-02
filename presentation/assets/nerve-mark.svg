@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" role="img" aria-labelledby="nmTitle nmDesc">
+  <title id="nmTitle">Abstract nerve pathway motif</title>
+  <desc id="nmDesc">Decorative line drawing of a meandering nerve pathway with nodes, concentric rings and small cross marks.</desc>
+  <defs>
+    <radialGradient id="fade" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#4fb3ad" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#4fb3ad" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4fb3ad" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#e08a6d" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="280" cy="280" r="240" fill="url(#fade)"/>
+  <g fill="none" stroke="#f8f5ef" stroke-opacity="0.10" stroke-width="1">
+    <circle cx="280" cy="280" r="210"/>
+    <circle cx="280" cy="280" r="164"/>
+    <circle cx="280" cy="280" r="118"/>
+    <path d="M280 20v520M20 280h520"/>
+    <path d="M96 96l368 368M464 96L96 464"/>
+  </g>
+
+  <path d="M96 390c44-18 58-72 34-110-22-35-12-84 28-102 38-17 84 4 98 40 15 39 58 57 96 42 36-14 76 4 86 39" fill="none" stroke="url(#lineGrad)" stroke-width="3.5" stroke-linecap="round" opacity="0.95"/>
+
+  <g fill="#0f2438" stroke="#4fb3ad" stroke-width="3">
+    <circle cx="130" cy="380" r="9"/>
+    <circle cx="112" cy="260" r="6"/>
+    <circle cx="172" cy="170" r="7"/>
+    <circle cx="270" cy="196" r="5"/>
+    <circle cx="330" cy="300" r="9"/>
+    <circle cx="420" cy="260" r="5"/>
+    <circle cx="454" cy="338" r="7"/>
+  </g>
+  <g fill="#e08a6d">
+    <circle cx="130" cy="380" r="3"/>
+    <circle cx="330" cy="300" r="3.2"/>
+  </g>
+
+  <g stroke="#f8f5ef" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round">
+    <path d="M446 96v18M437 105h18"/>
+    <path d="M92 160v12M86 166h12"/>
+    <path d="M470 430v14M463 437h14"/>
+  </g>
+</svg>

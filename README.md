@@ -8,6 +8,7 @@ par le concept neurodynamique (mobilisation neurale).
 | Dossier / fichier | Contenu |
 |---|---|
 | `PFE_Neurodynamique/` | Projet principal : plan par parties (00_Front_Matter → 09_Presentation), bibliographie, figures, données et présentation de soutenance. Voir son `README.md` et `MANIFESTE.md`. |
+| `presentation/` | Diaporama HTML interactif de soutenance (20 diapositives, notes orales, export PDF paysage). Ouvrir `presentation/index.html` ou lire `presentation/README.md`. |
 | `pfe tess $/` | Version antérieure du même projet (avec une présentation supplémentaire). |
 | `extracted/` | Texte intégral et OCR des 6 articles PDF analysés (voir plus bas). |
 | `Revision_5e_Tunisie/` | Fiches de révision 5e (Anglais, Islamia) en HTML et PDF. |

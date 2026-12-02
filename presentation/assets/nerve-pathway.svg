@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" role="img" aria-labelledby="npTitle npDesc">
+  <title id="npTitle">Educational schematic of the cervical nerve roots and brachial nerve pathway</title>
+  <desc id="npDesc">Simplified line drawing of a head, neck, shoulder and arm, with a highlighted nerve pathway running from the lower cervical spine through the shoulder to the hand.</desc>
+  <defs>
+    <linearGradient id="nerveGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e7c7b"/>
+      <stop offset="0.55" stop-color="#2f8f86"/>
+      <stop offset="1" stop-color="#d97757"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- subtle grid -->
+  <g stroke="#0f2438" stroke-opacity="0.05" stroke-width="1">
+    <path d="M40 40H720M40 120H720M40 200H720M40 280H720M40 360H720M40 440H720"/>
+    <path d="M80 20V440M200 20V440M320 20V440M440 20V440M560 20V440M680 20V440"/>
+  </g>
+
+  <!-- body line art -->
+  <g fill="none" stroke="#cfc7b8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M308 96c0-30 23-54 52-54s52 24 52 54c0 27-16 48-39 53v19h-26v-19c-23-5-39-26-39-53Z"/>
+    <path d="M334 168v30M386 168v30"/>
+    <path d="M334 198c-42 8-88 26-110 56-14 20-17 45-17 74v102"/>
+    <path d="M386 198c22 6 38 14 52 26"/>
+    <path d="M386 198c18 22 24 48 24 78v152"/>
+    <path d="M207 430h96M410 430h68"/>
+    <!-- extended arm -->
+    <path d="M438 224c52 22 98 62 134 106 24 30 50 52 78 64"/>
+    <path d="M650 394c14 6 24 12 30 20 4 6 2 11-5 11-12 0-26-5-38-10"/>
+    <path d="M636 410c-6-3-10-6-12-9"/>
+    <!-- hand hint -->
+    <path d="M650 394c8-12 16-16 22-9M640 388c-4-10 0-18 8-18"/>
+  </g>
+
+  <!-- cervical root marks -->
+  <g stroke="#0e7c7b" stroke-width="4" stroke-linecap="round">
+    <path d="M350 156l-14-6M360 164l-15-5M370 172l-15-4"/>
+  </g>
+  <g fill="#0e7c7b">
+    <circle cx="336" cy="150" r="4.2"/>
+    <circle cx="345" cy="159" r="4.2"/>
+    <circle cx="355" cy="168" r="4.2"/>
+  </g>
+
+  <!-- nerve pathway -->
+  <g filter="url(#softGlow)">
+    <path d="M350 160c26 38 72 62 116 90 52 33 96 78 174 136" fill="none" stroke="url(#nerveGradient)" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g fill="#f8f5ef" stroke="#0e7c7b" stroke-width="3">
+    <circle cx="350" cy="160" r="7"/>
+    <circle cx="466" cy="250" r="6"/>
+    <circle cx="548" cy="318" r="5.5"/>
+    <circle cx="640" cy="386" r="6.5"/>
+  </g>
+  <g fill="#d97757">
+    <circle cx="640" cy="386" r="2.6"/>
+    <circle cx="466" cy="250" r="2.4"/>
+  </g>
+
+  <!-- labels -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#173a56">
+    <text x="56" y="122" font-weight="600">Cervical roots</text>
+    <text x="56" y="142" fill="#5d6b76" font-size="13">C5–T1 · brachial plexus</text>
+    <path d="M170 136c48-2 106 4 162 18" fill="none" stroke="#9aa6ae" stroke-width="1.5" stroke-dasharray="4 4"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#173a56">
+    <text x="474" y="86" font-weight="600">Neural interface</text>
+    <text x="474" y="106" fill="#5d6b76" font-size="13">foramen · scalenes · fascia</text>
+    <path d="M520 118c-8 30-22 56-42 78" fill="none" stroke="#9aa6ae" stroke-width="1.5" stroke-dasharray="4 4"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#173a56">
+    <text x="516" y="424" font-weight="600">Referred symptoms</text>
+    <text x="516" y="444" fill="#5d6b76" font-size="13">shoulder · arm · hand</text>
+    <path d="M612 412c10-6 18-12 24-20" fill="none" stroke="#d97757" stroke-width="1.8" stroke-dasharray="4 4"/>
+  </g>
+</svg>
